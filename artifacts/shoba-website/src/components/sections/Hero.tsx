@@ -47,7 +47,7 @@ export function Hero() {
               </a>
             </Button>
             <Button size="lg" variant="outline" className="text-lg px-10 py-6 border-white text-white hover:bg-white/10 hover:text-white rounded-full w-full sm:w-auto backdrop-blur-sm bg-transparent" asChild>
-              <a href={content.global.amazonBookUrl} target="_blank" rel="noopener noreferrer">
+              <a href={content.global.amazonComUrl} target="_blank" rel="noopener noreferrer">
                 Get the Book
               </a>
             </Button>

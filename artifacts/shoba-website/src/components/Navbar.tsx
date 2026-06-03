@@ -83,7 +83,7 @@ export function Navbar() {
           </ul>
           <div className="flex flex-col gap-3 mt-4 pt-4 border-t border-border">
             <Button asChild variant="outline" className="w-full justify-center">
-              <a href={content.global.amazonBookUrl} target="_blank" rel="noopener noreferrer">
+              <a href={content.global.amazonComUrl} target="_blank" rel="noopener noreferrer">
                 Get the Book
               </a>
             </Button>

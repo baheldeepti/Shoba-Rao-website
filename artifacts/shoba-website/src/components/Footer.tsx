@@ -50,7 +50,7 @@ export function Footer() {
                 </a>
               </Button>
               <Button asChild variant="outline" className="w-full justify-center border-secondary-foreground/20 text-white hover:bg-white/10">
-                <a href={content.global.amazonBookUrl} target="_blank" rel="noopener noreferrer">
+                <a href={content.global.amazonComUrl} target="_blank" rel="noopener noreferrer">
                   Get the Book
                 </a>
               </Button>
