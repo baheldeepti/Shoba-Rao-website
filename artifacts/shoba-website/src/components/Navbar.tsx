@@ -13,6 +13,7 @@ export function Navbar() {
     { name: "Keynotes", href: "#keynotes" },
     { name: "Book", href: "#book" },
     { name: "Resources", href: "#resources" },
+    { name: "Speaker Sheet", href: "#speaker-sheet" },
     { name: "News & Events", href: "#news-events" },
     { name: "Contact", href: "#contact" },
   ];
