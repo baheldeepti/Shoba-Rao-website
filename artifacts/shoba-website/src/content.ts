@@ -9,7 +9,7 @@ export const content = {
   global: {
     name: "Shoba Rao",
     email: "shoba@shobarao.com",
-    calendlyUrl: "https://calendly.com/shoba-shobarao",
+    calendlyUrl: "https://calendly.com/shobarao-toastmasters/30min?back=1&month=2026-05",
     amazonComUrl: "https://www.amazon.com/dp/B0BTRVJCQG",
     amazonInUrl: "https://www.amazon.in/Race-Against-Death-Shoba-Rao/dp/8119355024/ref=sr_1_1?crid=R8R7N8YEF5PV&keywords=9788119355020&qid=1687839907&sprefix=9788119355020%2Caps%2C288&sr=8-1&asin=B0BTRVJCQG&revisionId=cde00f16&format=1&depth=1",
     socialLinks: {
