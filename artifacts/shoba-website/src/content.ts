@@ -71,11 +71,11 @@ export const content = {
     description: "Digital tools designed to help you navigate your healthcare journey with confidence.",
     items: [
       {
-        title: "MediMate",
-        subtitle: "Doctor Visit Prep App",
-        description: "Prepare for your doctor's appointments with AI-powered guidance. Never leave a consultation without asking the right questions.",
+        title: "Vani",
+        subtitle: "Self-Advocacy App",
+        description: "Find your voice at the doctor's office. Vani helps you prepare the questions to ask — so you leave your appointment with answers, not regrets.",
         url: "https://doctor-visit-prep--deepti-medimate.replit.app/",
-        cta: "Try MediMate",
+        cta: "Try Vani",
       },
       {
         title: "Patient Navigator Hub",
