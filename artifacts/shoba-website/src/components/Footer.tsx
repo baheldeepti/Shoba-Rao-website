@@ -1,6 +1,7 @@
 import React from "react";
 import { content } from "../content";
-import { Facebook, Twitter, Linkedin, Mail } from "lucide-react";
+import { Facebook, Twitter, Linkedin } from "lucide-react";
+import { CopyEmail } from "./CopyEmail";
 import { Button } from "@/components/ui/button";
 
 export function Footer() {
@@ -23,9 +24,7 @@ export function Footer() {
               <a href={content.global.socialLinks.linkedin} target="_blank" rel="noopener noreferrer" className="p-2 bg-secondary-foreground/10 rounded-full hover:bg-primary hover:text-white transition-colors">
                 <Linkedin className="w-5 h-5" />
               </a>
-              <a href={`mailto:${content.global.email}`} className="p-2 bg-secondary-foreground/10 rounded-full hover:bg-primary hover:text-white transition-colors">
-                <Mail className="w-5 h-5" />
-              </a>
+              <CopyEmail variant="icon" />
             </div>
           </div>
           

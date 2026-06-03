@@ -1,8 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { content } from "../../content";
-import { Mail } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { CopyEmail } from "../CopyEmail";
 
 export function About() {
   return (
@@ -53,12 +52,7 @@ export function About() {
             </div>
 
             <div className="mt-12 flex flex-wrap gap-4">
-              <Button asChild className="bg-secondary text-secondary-foreground hover:bg-secondary/90">
-                <a href={`mailto:${content.global.email}`}>
-                  <Mail className="mr-2 h-4 w-4" />
-                  Email Shoba
-                </a>
-              </Button>
+              <CopyEmail variant="button" />
             </div>
           </motion.div>
         </div>

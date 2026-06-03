@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle2, Mail, MessageSquare } from "lucide-react";
+import { CopyEmail } from "../CopyEmail";
 
 export function Contact() {
   const [contactStatus, setContactStatus] = useState<"idle" | "submitting" | "success">("idle");
@@ -95,9 +96,7 @@ export function Contact() {
                     </div>
                     <div>
                       <p className="text-sm font-medium text-muted-foreground uppercase tracking-wider mb-1">Email</p>
-                      <a href={`mailto:${content.global.email}`} className="text-lg font-medium text-foreground hover:text-primary transition-colors">
-                        {content.global.email}
-                      </a>
+                      <CopyEmail variant="link" />
                     </div>
                   </div>
                   
