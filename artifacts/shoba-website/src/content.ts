@@ -80,8 +80,8 @@ export const content = {
       },
       {
         title: "Patient Navigator Hub",
-        subtitle: "Resource Center",
-        description: "A comprehensive resource hub for navigating the healthcare system — from insurance to specialists, all in one place.",
+        subtitle: "Kidney Patient Resource Center",
+        description: "A dedicated resource hub for kidney patients — guidance on navigating diagnosis, treatment options, transplant journeys, and connecting with specialists.",
         url: "https://patient-navigator-hub.replit.app/",
         cta: "Explore Resources",
       },
