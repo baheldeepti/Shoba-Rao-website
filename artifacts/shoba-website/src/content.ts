@@ -20,7 +20,7 @@ export const content = {
     logoWhite,
   },
   hero: {
-    title: "Advocacy Mentor \u00B7 Keynote Speaker \u00B7 Author \u00B7 Cancer Survivor",
+    title: "TEDx Speaker \u00B7 Advocacy Mentor \u00B7 Keynote Speaker \u00B7 Author \u00B7 Cancer Survivor",
     tagline: "Empowering you to advocate for yourself in healthcare, at work, and in life.",
     image: tedxImage,
     stats: [
