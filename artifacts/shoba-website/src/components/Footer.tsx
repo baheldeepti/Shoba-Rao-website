@@ -9,46 +9,65 @@ export function Footer() {
     <footer className="bg-secondary text-secondary-foreground py-16">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+
+          {/* Brand */}
           <div className="col-span-1 md:col-span-2">
-            <img src={content.global.logoWhite} alt={content.global.name} className="h-12 mb-6 object-contain" />
-            <p className="text-secondary-foreground/80 max-w-md mb-8">
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-9 h-9 bg-primary rounded-lg flex items-center justify-center">
+                <span className="text-white font-serif text-xl font-bold leading-none">S</span>
+              </div>
+              <span className="text-xl font-serif font-bold text-white">Shoba Rao</span>
+            </div>
+            <p className="text-secondary-foreground/70 max-w-sm mb-8 text-sm font-light leading-relaxed">
               {content.hero.tagline}
             </p>
-            <div className="flex gap-4">
-              <a href={content.global.socialLinks.facebook} target="_blank" rel="noopener noreferrer" className="p-2 bg-secondary-foreground/10 rounded-full hover:bg-primary hover:text-white transition-colors">
-                <Facebook className="w-5 h-5" />
-              </a>
-              <a href={content.global.socialLinks.twitter} target="_blank" rel="noopener noreferrer" className="p-2 bg-secondary-foreground/10 rounded-full hover:bg-primary hover:text-white transition-colors">
-                <Twitter className="w-5 h-5" />
-              </a>
-              <a href={content.global.socialLinks.linkedin} target="_blank" rel="noopener noreferrer" className="p-2 bg-secondary-foreground/10 rounded-full hover:bg-primary hover:text-white transition-colors">
-                <Linkedin className="w-5 h-5" />
-              </a>
+            <div className="flex gap-3">
+              {[
+                { href: content.global.socialLinks.facebook, Icon: Facebook },
+                { href: content.global.socialLinks.twitter, Icon: Twitter },
+                { href: content.global.socialLinks.linkedin, Icon: Linkedin },
+              ].map(({ href, Icon }) => (
+                <a
+                  key={href}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-9 h-9 bg-white/10 rounded-xl flex items-center justify-center hover:bg-primary hover:text-white transition-colors"
+                >
+                  <Icon className="w-4 h-4" />
+                </a>
+              ))}
               <CopyEmail variant="icon" />
             </div>
           </div>
-          
+
+          {/* Quick Links */}
           <div>
-            <h3 className="text-xl font-bold mb-6 text-white">Quick Links</h3>
-            <ul className="space-y-4">
-              <li><a href="#home" className="text-secondary-foreground/80 hover:text-white transition-colors">Home</a></li>
-              <li><a href="#about" className="text-secondary-foreground/80 hover:text-white transition-colors">About</a></li>
-              <li><a href="#keynotes" className="text-secondary-foreground/80 hover:text-white transition-colors">Keynotes</a></li>
-              <li><a href="#book" className="text-secondary-foreground/80 hover:text-white transition-colors">Book</a></li>
-              <li><a href="#resources" className="text-secondary-foreground/80 hover:text-white transition-colors">Resources</a></li>
-              <li><a href="#contact" className="text-secondary-foreground/80 hover:text-white transition-colors">Contact</a></li>
+            <h3 className="text-sm font-semibold text-white uppercase tracking-widest mb-6">Quick Links</h3>
+            <ul className="space-y-3">
+              {["Home","About","Keynotes","Book","Resources","Vani App","Contact"].map((n) => (
+                <li key={n}>
+                  <a
+                    href={`#${n.toLowerCase().replace(/ /g, "-")}`}
+                    className="text-sm text-secondary-foreground/60 hover:text-white transition-colors"
+                  >
+                    {n}
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
-          
+
+          {/* Take Action */}
           <div>
-            <h3 className="text-xl font-bold mb-6 text-white">Take Action</h3>
-            <div className="space-y-4 flex flex-col items-start">
-              <Button asChild className="w-full justify-center bg-accent text-accent-foreground hover:bg-accent/90">
+            <h3 className="text-sm font-semibold text-white uppercase tracking-widest mb-6">Take Action</h3>
+            <div className="flex flex-col gap-3">
+              <Button asChild className="w-full justify-center rounded-full bg-accent text-accent-foreground hover:bg-accent/90 font-semibold">
                 <a href={content.global.calendlyUrl} target="_blank" rel="noopener noreferrer">
                   Book Shoba
                 </a>
               </Button>
-              <Button asChild variant="outline" className="w-full justify-center border-secondary-foreground/20 text-white hover:bg-white/10">
+              <Button asChild variant="outline" className="w-full justify-center rounded-full border-white/20 text-white hover:bg-white/10">
                 <a href={content.global.amazonComUrl} target="_blank" rel="noopener noreferrer">
                   Get the Book
                 </a>
@@ -56,10 +75,10 @@ export function Footer() {
             </div>
           </div>
         </div>
-        
-        <div className="pt-8 border-t border-secondary-foreground/20 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-secondary-foreground/60">
+
+        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-secondary-foreground/40">
           <p>&copy; {new Date().getFullYear()} {content.global.name}. All rights reserved.</p>
-          <div className="flex gap-4">
+          <div className="flex gap-6">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
           </div>
