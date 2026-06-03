@@ -13,6 +13,7 @@ export function Navbar() {
     { name: "Keynotes", href: "#keynotes" },
     { name: "Book", href: "#book" },
     { name: "Resources", href: "#resources" },
+    { name: "News & Events", href: "#news-events" },
     { name: "Contact", href: "#contact" },
   ];
 
@@ -41,7 +42,7 @@ export function Navbar() {
             </ul>
             <div className="flex items-center gap-4">
               <Button asChild variant="outline" className="text-secondary border-secondary/20 hover:bg-secondary/5">
-                <a href={content.global.amazonBookUrl} target="_blank" rel="noopener noreferrer">
+                <a href={content.global.amazonComUrl} target="_blank" rel="noopener noreferrer">
                   Get the Book
                 </a>
               </Button>
