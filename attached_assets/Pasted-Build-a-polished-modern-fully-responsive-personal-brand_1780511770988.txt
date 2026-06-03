@@ -1,0 +1,30 @@
+Build a polished, modern, fully responsive personal-brand website for Shoba Rao — an advocacy mentor, keynote speaker, author, and cancer survivor — based on the Product Requirements Document above. Implement every section in Part 1 exactly, using the real copy provided, and honor all the ADD / REMOVE / NEW notes.
+Tech & structure
+
+Use a clean modern stack: React (Vite) + Tailwind CSS, component-per-section, with a simple file-based router for the pages listed in §13. No CMS, no database for content — content lives in the code so it's fast and trivially editable later by typing changes to me.
+Mobile-first and fully responsive. Sticky, minimal top navigation that collapses to a hamburger on mobile.
+Accessible: semantic HTML, alt text on all images, WCAG-AA color contrast, keyboard-navigable, visible focus states.
+Fast: lazy-load images and video thumbnails; no heavy libraries unless needed.
+No shopping cart, no checkout, no payment code. Book purchases are external links only (Amazon + optional Stripe Payment Link).
+
+Design direction (this is the "more polished" part — take it seriously)
+
+Tone: warm, confident, inspirational, professional. This is a premium speaker's site, not a template.
+Typography: pair an elegant serif for headings (author/editorial feel) with a clean, highly legible sans-serif for body text. Generous line-height and whitespace.
+Color: build a refined palette around her existing brand blue/teal — a deep navy or teal as the anchor, soft neutral backgrounds, and one warm accent color for CTAs. Avoid flat default-blue; aim for a considered, cohesive palette.
+Layout: spacious editorial sections, strong hero with the portrait, clear visual hierarchy, consistent vertical rhythm. Use subtle scroll-reveal fade-ins and gentle hover transitions — tasteful, never gimmicky.
+The three keynote cards, the testimonial cards, and the video gallery should each feel like distinct, designed components, not stacked boxes.
+Make the two key conversion actions impossible to miss on every screen: Book Shoba (Calendly) and Get the Book (Amazon). Style them as the primary buttons site-wide.
+
+Functional requirements
+
+"Book Shoba" buttons in the nav, hero, and contact page all open {{CALENDLY_URL}} (open in a new tab; or embed the Calendly inline widget on the Contact page if straightforward).
+The {{APP_NAME}} section (§8) and a nav link both point to {{APP_URL}}, opening in a new tab.
+Book buttons link to {{AMAZON_BOOK_URL}} (and {{STRIPE_PAYMENT_URL}} if present; otherwise omit the direct-buy button).
+Newsletter form: capture Name + Email and POST to a placeholder handler I can wire to an email provider later; show a success state.
+Contact form: Name + Email + Message with a success state.
+
+Deliverable
+
+A complete, deployable site I can publish on Replit. After building, give me a short list of exactly where to (1) connect the newsletter form to an email provider, (2) swap in final images/PDF, and (3) deploy with my custom domain shobarao.com.
+Keep all editable text in clearly-named, obvious places so I can change copy by just asking you.
