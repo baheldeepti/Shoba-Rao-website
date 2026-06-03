@@ -27,9 +27,29 @@ export function Hero() {
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-6 leading-tight drop-shadow-lg">
               {content.global.name}
             </h1>
-            <p className="text-xl md:text-2xl font-medium text-primary mb-8 tracking-wide uppercase">
-              {content.hero.title}
-            </p>
+            <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 mb-8">
+              {content.hero.title.split(" · ").map((part, i, arr) => (
+                <React.Fragment key={part}>
+                  {part.startsWith("TEDx") ? (
+                    <span className="inline-flex items-baseline gap-0 text-xl md:text-2xl font-medium tracking-wide uppercase">
+                      <span
+                        className="inline-block px-2 py-0.5 text-white font-extrabold tracking-tight"
+                        style={{ background: "#E62B1E", fontFamily: "Helvetica Neue, Helvetica, Arial, sans-serif", letterSpacing: "0.02em" }}
+                      >
+                        TED
+                        <span style={{ fontWeight: 300 }}>x</span>
+                      </span>
+                      <span className="text-primary ml-1.5">{part.slice(4)}</span>
+                    </span>
+                  ) : (
+                    <span className="text-xl md:text-2xl font-medium text-primary tracking-wide uppercase">{part}</span>
+                  )}
+                  {i < arr.length - 1 && (
+                    <span className="text-primary/60 text-xl md:text-2xl font-medium">·</span>
+                  )}
+                </React.Fragment>
+              ))}
+            </div>
             <p className="text-lg md:text-2xl text-white/90 mb-12 max-w-2xl mx-auto font-light leading-relaxed">
               {content.hero.tagline}
             </p>
