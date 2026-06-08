@@ -4,8 +4,7 @@ import { content } from "../../content";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { CheckCircle2, Mail, MessageSquare, Calendar } from "lucide-react";
-import { CopyEmail } from "../CopyEmail";
+import { CheckCircle2, MessageSquare, Calendar } from "lucide-react";
 
 export function Contact() {
   const [contactStatus, setContactStatus] = useState<"idle" | "submitting" | "success">("idle");
@@ -96,28 +95,18 @@ export function Contact() {
             {/* Direct contact */}
             <div className="bg-white rounded-3xl border border-gray-100 shadow-sm p-8">
               <h3 className="text-xl font-serif font-bold text-secondary mb-6">Connect Directly</h3>
-              <div className="space-y-5">
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-2xl bg-primary/10 flex items-center justify-center shrink-0">
-                    <Mail className="w-5 h-5 text-primary" />
-                  </div>
-                  <div>
-                    <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1">Email</p>
-                    <CopyEmail variant="link" />
-                  </div>
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-2xl bg-accent/10 flex items-center justify-center shrink-0">
+                  <Calendar className="w-5 h-5 text-accent" />
                 </div>
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-2xl bg-accent/10 flex items-center justify-center shrink-0">
-                    <Calendar className="w-5 h-5 text-accent" />
-                  </div>
-                  <div>
-                    <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Booking</p>
-                    <Button asChild className="rounded-full bg-accent text-accent-foreground hover:bg-accent/90 text-sm px-5 py-2 h-auto font-semibold">
-                      <a href={content.global.calendlyUrl} target="_blank" rel="noopener noreferrer">
-                        Schedule on Calendly
-                      </a>
-                    </Button>
-                  </div>
+                <div>
+                  <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1">Booking</p>
+                  <p className="text-sm text-gray-500 mb-3 font-light">Pick a time that works for you — Shoba will meet you there.</p>
+                  <Button asChild className="rounded-full bg-accent text-accent-foreground hover:bg-accent/90 text-sm px-5 py-2 h-auto font-semibold">
+                    <a href={content.global.calendlyUrl} target="_blank" rel="noopener noreferrer">
+                      Schedule on Calendly
+                    </a>
+                  </Button>
                 </div>
               </div>
             </div>

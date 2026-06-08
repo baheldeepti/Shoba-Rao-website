@@ -1,7 +1,6 @@
 import React from "react";
 import { content } from "../content";
 import { Facebook, Twitter, Linkedin } from "lucide-react";
-import { CopyEmail } from "./CopyEmail";
 import { Button } from "@/components/ui/button";
 
 export function Footer() {
@@ -37,7 +36,6 @@ export function Footer() {
                   <Icon className="w-4 h-4" />
                 </a>
               ))}
-              <CopyEmail variant="icon" />
             </div>
           </div>
 
@@ -45,13 +43,22 @@ export function Footer() {
           <div>
             <h3 className="text-sm font-semibold text-white uppercase tracking-widest mb-6">Quick Links</h3>
             <ul className="space-y-3">
-              {["Home","About","Keynotes","Book","Resources","Vani App","Contact"].map((n) => (
-                <li key={n}>
+              {[
+                { label: "Home", href: "#home" },
+                { label: "About", href: "#about" },
+                { label: "Keynotes", href: "#keynotes" },
+                { label: "Book", href: "#book" },
+                { label: "Resources", href: "#resources" },
+                { label: "Vani App", href: "#vani" },
+                { label: "News & Events", href: "#news-events" },
+                { label: "Contact", href: "#contact" },
+              ].map((link) => (
+                <li key={link.href}>
                   <a
-                    href={`#${n.toLowerCase().replace(/ /g, "-")}`}
+                    href={link.href}
                     className="text-sm text-secondary-foreground/60 hover:text-white transition-colors"
                   >
-                    {n}
+                    {link.label}
                   </a>
                 </li>
               ))}

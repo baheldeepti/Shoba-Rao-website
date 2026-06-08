@@ -1,0 +1,1 @@
+- [Shoba website content](shoba-website-content.md) — content.ts is source of truth; no fabricated events (honest empty state), contact = Calendly not email

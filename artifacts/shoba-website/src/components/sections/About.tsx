@@ -1,7 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { content } from "../../content";
-import { CopyEmail } from "../CopyEmail";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 
@@ -61,14 +60,21 @@ export function About() {
             </div>
 
             <div className="mt-10 flex flex-wrap gap-4">
-              <CopyEmail variant="button" />
               <Button
                 asChild
-                variant="outline"
-                className="rounded-full border-gray-200 text-secondary hover:border-primary hover:text-primary gap-2"
+                className="rounded-full bg-accent text-accent-foreground hover:bg-accent/90 font-semibold gap-2 px-6"
               >
                 <a href={content.global.calendlyUrl} target="_blank" rel="noopener noreferrer">
                   Book a Session <ArrowRight className="w-4 h-4" />
+                </a>
+              </Button>
+              <Button
+                asChild
+                variant="outline"
+                className="rounded-full border-gray-200 text-secondary hover:border-primary hover:text-primary"
+              >
+                <a href={content.global.amazonComUrl} target="_blank" rel="noopener noreferrer">
+                  Get the Book
                 </a>
               </Button>
             </div>
