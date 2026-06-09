@@ -3,6 +3,8 @@ import { content } from "../content";
 import { Facebook, Twitter, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+const base = import.meta.env.BASE_URL;
+
 export function Footer() {
   return (
     <footer className="bg-secondary text-secondary-foreground py-16">
@@ -55,7 +57,7 @@ export function Footer() {
               ].map((link) => (
                 <li key={link.href}>
                   <a
-                    href={link.href}
+                    href={`${base}${link.href}`}
                     className="text-sm text-secondary-foreground/60 hover:text-white transition-colors"
                   >
                     {link.label}

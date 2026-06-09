@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { Link } from "wouter";
 import { content } from "../../content";
 import { Play, ExternalLink, Mic, Calendar, FileText, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -115,41 +116,46 @@ export function NewsEvents() {
             >
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {content.newsEvents.posts.map((post, i) => (
-                  <motion.a
-                    key={post.title}
-                    href={post.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <motion.div
+                    key={post.slug}
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.4, delay: i * 0.05 }}
-                    className="group flex flex-col bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 border border-secondary/5"
-                    data-testid={`card-post-${i}`}
                   >
-                    <div className="aspect-video overflow-hidden">
-                      {post.image ? (
-                        <img
-                          src={post.image}
-                          alt={post.title}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                          loading="lazy"
-                        />
-                      ) : (
-                        <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-secondary to-primary">
-                          <FileText className="w-10 h-10 text-white/70" />
-                        </div>
-                      )}
-                    </div>
-                    <div className="p-6 flex flex-col flex-1">
-                      <h3 className="text-base font-semibold text-secondary leading-snug group-hover:text-primary transition-colors duration-200 mb-3 flex-1">
-                        {post.title}
-                      </h3>
-                      <span className="inline-flex items-center gap-1 text-xs font-medium text-primary">
-                        Read more <ExternalLink className="w-3 h-3" />
-                      </span>
-                    </div>
-                  </motion.a>
+                    <Link
+                      href={`/posts/${post.slug}`}
+                      className="group flex flex-col h-full bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 border border-secondary/5"
+                      data-testid={`card-post-${i}`}
+                    >
+                      <div className="aspect-video overflow-hidden">
+                        {post.image ? (
+                          <img
+                            src={post.image}
+                            alt={post.title}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            loading="lazy"
+                          />
+                        ) : (
+                          <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-secondary to-primary">
+                            <FileText className="w-10 h-10 text-white/70" />
+                          </div>
+                        )}
+                      </div>
+                      <div className="p-6 flex flex-col flex-1">
+                        <span className="text-xs font-medium text-gray-400 mb-2">{post.date}</span>
+                        <h3 className="text-base font-semibold text-secondary leading-snug group-hover:text-primary transition-colors duration-200 mb-2">
+                          {post.title}
+                        </h3>
+                        <p className="text-sm text-gray-500 font-light leading-relaxed mb-4 flex-1">
+                          {post.excerpt}
+                        </p>
+                        <span className="inline-flex items-center gap-1 text-xs font-medium text-primary">
+                          Read more <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
+                        </span>
+                      </div>
+                    </Link>
+                  </motion.div>
                 ))}
               </div>
             </motion.div>

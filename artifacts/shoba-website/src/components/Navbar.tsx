@@ -3,6 +3,8 @@ import { Menu, X } from "lucide-react";
 import { content } from "../content";
 import { Button } from "@/components/ui/button";
 
+const base = import.meta.env.BASE_URL;
+
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -24,7 +26,7 @@ export function Navbar() {
         <div className="flex items-center justify-between h-20">
 
           {/* Logo */}
-          <a href="#home" className="flex items-center gap-3 group">
+          <a href={`${base}#home`} className="flex items-center gap-3 group">
             <div className="w-9 h-9 bg-primary rounded-lg flex items-center justify-center shadow-sm group-hover:bg-primary/90 transition-colors">
               <span className="text-white font-serif text-xl font-bold leading-none">S</span>
             </div>
@@ -36,7 +38,7 @@ export function Navbar() {
             {navLinks.filter(l => l.name !== "Home").map((link) => (
               <a
                 key={link.name}
-                href={link.href}
+                href={`${base}${link.href}`}
                 className="text-sm font-medium text-gray-500 hover:text-primary transition-colors"
               >
                 {link.name}
@@ -76,7 +78,7 @@ export function Navbar() {
             {navLinks.map((link) => (
               <li key={link.name}>
                 <a
-                  href={link.href}
+                  href={`${base}${link.href}`}
                   className="block px-4 py-2.5 rounded-lg text-gray-600 hover:bg-primary/5 hover:text-primary transition-colors font-medium"
                   onClick={() => setIsOpen(false)}
                 >

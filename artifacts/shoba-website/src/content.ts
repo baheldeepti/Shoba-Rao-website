@@ -1,3 +1,4 @@
+import { blogPosts } from "./postsData";
 import tedxImage from "@assets/shoba-tedx.jpg";
 import speakUpImage from "@assets/shoba-speak-up.jpg";
 import interviewImage from "@assets/shoba-interview.jpg";
@@ -205,93 +206,7 @@ export const content = {
         url: "https://shobarao.com/video/live-it-give-it/",
       },
     ],
-    posts: [
-      {
-        title: "Nutritional Myth Busters",
-        url: "https://shobarao.com/uncategorized/nutritional-myth-busters/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/35012b0e-b895-4972-9005-335fba9d21f3-qyrhxbf1er20b6afwvd8s4smho6wasfy9zsfmjss5k.png",
-      },
-      {
-        title: "Learning is a constant",
-        url: "https://shobarao.com/life-philosophical-thought/learning-is-a-constant/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/Screenshot-2024-11-10-at-5.48.56%E2%80%AFPM-qwvns5h23531p0vleoy5o81r96phfwe3sffj51gfpk.png",
-      },
-      {
-        title: "50 years of learning",
-        url: "https://shobarao.com/uncategorized/50-years-of-learning/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/Blue-About-image-qr5f6qp7iria83ukh3qmirkkhmh2pju8sh5oio75oo.png",
-      },
-      {
-        title: "An ode to old",
-        url: "https://shobarao.com/life-philosophical-thought/an-ode-to-old/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/3AAA1BB7-EDF6-4C00-8B7E-05AA970C6222_1_105_c-qucx1u1478dky4t0cfzl0rbh2hkah7cayzy9snl2tk.jpeg",
-      },
-      {
-        title: "Beware",
-        url: "https://shobarao.com/uncategorized/beware/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/dc1444e2-14c4-475c-82b6-b6a7642a6597-qtchbjb1iwm0f9ttecghn531s29c1u3bubox80k2a0.webp",
-      },
-      {
-        title: "Why Self Advocate?",
-        url: "https://shobarao.com/self-advocacy/why-self-advocate/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/41af26b7-7428-4db6-9be6-a0386fa2efed-qt0ztqg8yj2kggaa0vjvgirqvkhaj0hpwg4eszvt6w.jpeg",
-      },
-      {
-        title: "Preparing for a TEDx talk",
-        url: "https://shobarao.com/uncategorized/preparing-for-a-tedx-talk/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/file-1-qr5f6i8nt96pbm6uui2zebpf55mrs9wnrbab76jp8o.png",
-      },
-      {
-        title: "Basket workout",
-        url: "https://shobarao.com/uncategorized/basket-workout/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/file-2-qr5f6gczfl44oe9l5h9q9c6hydw1cvp731zc8mmhl4.png",
-      },
-      {
-        title: "Welcome to My Blog",
-        url: "https://shobarao.com/uncategorized/welcome-to-my-blog/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/file-qr5f6qp7iria83ukh3qmirkkhmh2pju8sh5oio75oo.png",
-      },
-      {
-        title: "Lucky me!",
-        url: "https://shobarao.com/uncategorized/lucky-me/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/file-3-qr5f6ugka3nfijp3v5d4sqmev5yjkc964zrmfs1kzs.png",
-      },
-      {
-        title: "Undie",
-        url: "https://shobarao.com/uncategorized/undie/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/file-4-qr5f6mxurfd4xo0132448siq42zlurfbfyjqlkcqdk.png",
-      },
-      {
-        title: "Where was I",
-        url: "https://shobarao.com/uncategorized/where-was-i/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/file-5-qr5f6k4c6x99yu44jiw8jb8cbxdi7o44fkla5qgww8.png",
-      },
-      {
-        title: "When Broken Glass floats and The man who knew Infinity",
-        url: "https://shobarao.com/books/when-broken-glass-floats-and-the-man-who-knew-infinity/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/file-6-qr5f6gczfl44oe9l5h9q9c6hydw1cvp731zc8mmhl4.png",
-      },
-      {
-        title: "A kind request…",
-        url: "https://shobarao.com/uncategorized/a-kind-request/",
-        image: "",
-      },
-      {
-        title: "Finger Millet Biscuits",
-        url: "https://shobarao.com/recipes/finger-millet-biscuits/",
-        image: "",
-      },
-      {
-        title: "Maus",
-        url: "https://shobarao.com/books/maus/",
-        image: "",
-      },
-      {
-        title: "Mothers",
-        url: "https://shobarao.com/uncategorized/mothers/",
-        image: "https://shobarao.com/wp-content/uploads/elementor/thumbs/file-8-qr5f6prdbxgzwhvxmlbzy9t3w8lphuqigci71e8juw.png",
-      },
-    ],
+    posts: blogPosts,
     podcasts: [
       {
         show: "The Leaders Edge",
