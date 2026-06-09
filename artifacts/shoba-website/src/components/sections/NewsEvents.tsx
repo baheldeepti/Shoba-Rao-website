@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "wouter";
 import { content } from "../../content";
-import { Play, ExternalLink, Mic, Calendar, FileText, ArrowRight } from "lucide-react";
+import { Play, Mic, Calendar, FileText, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 type Tab = "videos" | "posts" | "podcasts" | "events";
@@ -172,35 +172,36 @@ export function NewsEvents() {
             >
               <div className="flex flex-col gap-4 max-w-3xl">
                 {content.newsEvents.podcasts.map((pod, i) => (
-                  <motion.a
-                    key={pod.url}
-                    href={pod.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <motion.div
+                    key={pod.slug}
                     initial={{ opacity: 0, x: -16 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.4, delay: i * 0.06 }}
-                    className="group flex items-center gap-5 bg-white rounded-2xl p-4 shadow-sm hover:shadow-md border border-secondary/5 transition-shadow duration-300"
-                    data-testid={`card-podcast-${i}`}
                   >
-                    <div className="shrink-0 w-16 h-16 rounded-xl overflow-hidden bg-primary/10">
-                      {pod.thumbnail ? (
-                        <img src={pod.thumbnail} alt={pod.show} className="w-full h-full object-cover" loading="lazy" />
-                      ) : (
-                        <div className="w-full h-full flex items-center justify-center">
-                          <Mic className="w-6 h-6 text-primary" />
-                        </div>
-                      )}
-                    </div>
-                    <div className="flex-1 min-w-0">
-                      <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-1">{pod.show}</p>
-                      <h3 className="text-sm font-semibold text-secondary leading-snug group-hover:text-primary transition-colors duration-200">
-                        {pod.title}
-                      </h3>
-                    </div>
-                    <ExternalLink className="w-4 h-4 text-gray-400 shrink-0" />
-                  </motion.a>
+                    <Link
+                      href={`/podcasts/${pod.slug}`}
+                      className="group flex items-center gap-5 bg-white rounded-2xl p-4 shadow-sm hover:shadow-md border border-secondary/5 transition-shadow duration-300"
+                      data-testid={`card-podcast-${i}`}
+                    >
+                      <div className="shrink-0 w-16 h-16 rounded-xl overflow-hidden bg-primary/10">
+                        {pod.thumbnail ? (
+                          <img src={pod.thumbnail} alt={pod.show} className="w-full h-full object-cover" loading="lazy" />
+                        ) : (
+                          <div className="w-full h-full flex items-center justify-center">
+                            <Mic className="w-6 h-6 text-primary" />
+                          </div>
+                        )}
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-1">{pod.show}</p>
+                        <h3 className="text-sm font-semibold text-secondary leading-snug group-hover:text-primary transition-colors duration-200">
+                          {pod.title}
+                        </h3>
+                      </div>
+                      <ArrowRight className="w-4 h-4 text-gray-400 shrink-0 group-hover:text-primary group-hover:translate-x-0.5 transition-all" />
+                    </Link>
+                  </motion.div>
                 ))}
               </div>
             </motion.div>

@@ -1,4 +1,5 @@
 import { blogPosts } from "./postsData";
+import { podcastEpisodes } from "./podcastsData";
 import tedxImage from "@assets/shoba-tedx.jpg";
 import speakUpImage from "@assets/shoba-speak-up.jpg";
 import interviewImage from "@assets/shoba-interview.jpg";
@@ -207,44 +208,7 @@ export const content = {
       },
     ],
     posts: blogPosts,
-    podcasts: [
-      {
-        show: "The Leaders Edge",
-        title: "Path to your personal and leadership growth",
-        url: "https://shobarao.com/podcast/the-leaders-edge-path-to-your-personal-and-leadership-growth/",
-        thumbnail: "https://shobarao.com/wp-content/uploads/elementor/thumbs/The-Leaders-Edge-Path-to-your-personal-and-leadership-growth-qwy872ehm5doiycjk9q6e6rysiroh70g74l7l6luo8.jpg",
-      },
-      {
-        show: "BEHAS",
-        title: "My Race Against Death – An Inspiring Fight Against Illness and the Journey to Empower Others",
-        url: "https://shobarao.com/podcast/behas-my-race-against-death-an-inspiring-fight-against-illness-and-the-journey-to-empower-others/",
-        thumbnail: "https://shobarao.com/wp-content/uploads/elementor/thumbs/Shoba-Rao-Podcast-2-qtj4igwieobvilytlgw8n7a3gc2ct0wf2hje4t1gug.png",
-      },
-      {
-        show: "My Blurred Opinion",
-        title: "My Race Against Death",
-        url: "https://shobarao.com/podcast/my-blurred-opinion-my-race-against-death/",
-        thumbnail: "https://shobarao.com/wp-content/uploads/elementor/thumbs/Shoba-Rao-Podcast-5-qtj4illpcuib4nrzu0xdho3ef9f6vif2r4stj6uhzc.png",
-      },
-      {
-        show: "Breaking Bias",
-        title: "My Race Against Death",
-        url: "https://shobarao.com/podcast/breaking-bias-my-race-against-death/",
-        thumbnail: "https://shobarao.com/wp-content/uploads/elementor/thumbs/Shoba-Rao-Podcast-3-qtj4iis6sceg5tw3ahphs6t0n3t38f3vqqud3cyoi0.png",
-      },
-      {
-        show: "Get Savvy – Demystifying Healthcare",
-        title: "My Race Against Death – I'm not my disease",
-        url: "https://shobarao.com/podcast/get-savvy-demystifying-healthcare-my-race-against-death-im-not-my-disease/",
-        thumbnail: "https://shobarao.com/wp-content/uploads/elementor/thumbs/Shoba-Rao-Podcast-4-qtj4iknv60h0t1tcziiqx6bxtvjtntbcf05c1wvw5k.png",
-      },
-      {
-        show: "Indie Books International",
-        title: "How to overcome personal challenges successfully",
-        url: "https://shobarao.com/podcast/indie-books-international-how-to-overcome-personal-challenges-successfully/",
-        thumbnail: "https://shobarao.com/wp-content/uploads/elementor/thumbs/Shoba-Rao-Podcast-qtj4inhdqikvrvp9j1qmmnmbm15xawmjfe3shqrpmw.png",
-      },
-    ],
+    podcasts: podcastEpisodes,
     events: [] as {
       title: string;
       location: string;
