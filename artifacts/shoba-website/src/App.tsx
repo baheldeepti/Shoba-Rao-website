@@ -7,6 +7,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Post from "@/pages/post";
 import Podcast from "@/pages/podcast";
+import Video from "@/pages/video";
 
 const queryClient = new QueryClient();
 
@@ -16,6 +17,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/posts/:slug" component={Post} />
       <Route path="/podcasts/:slug" component={Podcast} />
+      <Route path="/videos/:slug" component={Video} />
       <Route component={NotFound} />
     </Switch>
   );

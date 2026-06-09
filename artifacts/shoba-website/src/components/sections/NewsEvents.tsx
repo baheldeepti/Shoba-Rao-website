@@ -70,36 +70,37 @@ export function NewsEvents() {
             >
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {content.newsEvents.videos.map((video, i) => (
-                  <motion.a
-                    key={video.title}
-                    href={video.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <motion.div
+                    key={video.slug}
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.4, delay: i * 0.05 }}
-                    className="group block cursor-pointer"
-                    data-testid={`card-video-${i}`}
                   >
-                    <div className="relative aspect-video rounded-xl overflow-hidden bg-secondary/10 mb-3 shadow-sm group-hover:shadow-md transition-shadow duration-300">
-                      <img
-                        src={video.thumbnail}
-                        alt={video.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                        loading="lazy"
-                      />
-                      <div className="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition-colors duration-300" />
-                      <div className="absolute inset-0 flex items-center justify-center">
-                        <div className="w-12 h-12 rounded-full bg-white/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
-                          <Play className="w-5 h-5 text-secondary fill-secondary ml-0.5" />
+                    <Link
+                      href={`/videos/${video.slug}`}
+                      className="group block cursor-pointer"
+                      data-testid={`card-video-${i}`}
+                    >
+                      <div className="relative aspect-video rounded-xl overflow-hidden bg-secondary/10 mb-3 shadow-sm group-hover:shadow-md transition-shadow duration-300">
+                        <img
+                          src={video.thumbnail}
+                          alt={video.title}
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          loading="lazy"
+                        />
+                        <div className="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition-colors duration-300" />
+                        <div className="absolute inset-0 flex items-center justify-center">
+                          <div className="w-12 h-12 rounded-full bg-white/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <Play className="w-5 h-5 text-secondary fill-secondary ml-0.5" />
+                          </div>
                         </div>
                       </div>
-                    </div>
-                    <p className="text-sm font-medium text-secondary leading-snug group-hover:text-primary transition-colors duration-200">
-                      {video.title}
-                    </p>
-                  </motion.a>
+                      <p className="text-sm font-medium text-secondary leading-snug group-hover:text-primary transition-colors duration-200">
+                        {video.title}
+                      </p>
+                    </Link>
+                  </motion.div>
                 ))}
               </div>
             </motion.div>

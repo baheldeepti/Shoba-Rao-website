@@ -1,5 +1,6 @@
 import { blogPosts } from "./postsData";
 import { podcastEpisodes } from "./podcastsData";
+import { videoTalks } from "./videosData";
 import tedxImage from "@assets/shoba-tedx.jpg";
 import speakUpImage from "@assets/shoba-speak-up.jpg";
 import interviewImage from "@assets/shoba-interview.jpg";
@@ -130,83 +131,7 @@ export const content = {
   },
   newsEvents: {
     description: "Stay up-to-date with the latest news and events featuring Shoba Rao, including upcoming speaking engagements, book signings, and inspiring stories of resilience and triumph.",
-    videos: [
-      {
-        title: "Marriage – A Legacy System (Humorous Speech Contest)",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2025/11/Screenshot-2025-11-27-062711.png",
-        url: "https://shobarao.com/video/marriage-a-legacy-system-humorous-speech-contest/",
-      },
-      {
-        title: "Toastmasters Bay to Bay | Episode 77",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2025/10/Toastmasters-Bay-to-Bay-Episode-77.png",
-        url: "https://shobarao.com/video/toastmasters-bay-to-bay-episode-77/",
-      },
-      {
-        title: "New Normal",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2025/05/New-Normal-D101.png",
-        url: "https://shobarao.com/video/new-normal-d101/",
-      },
-      {
-        title: "BEHAS – My Race Against Death: An Inspiring Fight Against Illness and the Journey to Empower Others",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/11/Sitare-Spotlight-Ep.2-Shoba-Rao-on-fighting-cancer-and-advocating-for-ones-own-health.jpg",
-        url: "https://shobarao.com/video/behas-my-race-against-death-an-inspiring-fight-against-illness-and-the-journey-to-empower-others/",
-      },
-      {
-        title: "Shoba Rao | Speak Up: Moving Beyond Bias and Barriers | SPEAK: Resilience",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/Shoba-Rao-Speak-Up-Moving-Beyond-Bias-and-Barriers-SPEAK-Resilience.jpg",
-        url: "https://shobarao.com/video/shoba-rao-speak-up-moving-beyond-bias-and-barriers-speak-resilience/",
-      },
-      {
-        title: "The importance of healthcare self advocacy | Shoba Rao | TEDxTaftAvenue",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/The-importance-of-healthcare-self-advocacy-Shoba-Rao-TEDxTaftAvenue.jpg",
-        url: "https://shobarao.com/video/the-importance-of-healthcare-self-advocacy-shoba-rao-tedxtaftavenue/",
-      },
-      {
-        title: "Inspiration in Imperfection",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/Inspiration-in-Imperfection-Shoba-Roa.jpg",
-        url: "https://shobarao.com/video/inspiration-in-imperfection/",
-      },
-      {
-        title: "Interview with Shoba Rao, author of \u201CMy Race Against Death\u201D",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/Interview-with-Shoba-Rao-author-of-My-Race-Against-Death.jpg",
-        url: "https://shobarao.com/video/interview-with-shoba-rao-author-of-my-race-against-death/",
-      },
-      {
-        title: "My Race Against Death",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/Shoba-Rao-My-Race-Against-Death-thumbnail-.jpg",
-        url: "https://shobarao.com/video/my-race-against-death/",
-      },
-      {
-        title: "Epiphany",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/Epiphany-Humorous-Speech-at-Area-Level-Contest-Shoba-Rao.jpg",
-        url: "https://shobarao.com/video/epiphany/",
-      },
-      {
-        title: "Adaptive Confidence",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/Adaptive-Confidence-Shoba-Rao.jpg",
-        url: "https://shobarao.com/video/adaptive-confidence/",
-      },
-      {
-        title: "Happiness",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/Happiness-Shoba-Rao.jpg",
-        url: "https://shobarao.com/video/happiness/",
-      },
-      {
-        title: "As a Baggage, from Japan",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/As-a-Baggage-from-Japan-Shoba-Rao.jpg",
-        url: "https://shobarao.com/video/as-a-baggage-from-japan/",
-      },
-      {
-        title: "Death Speaks",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/Death-Speaks-Shoba-Rao.jpg",
-        url: "https://shobarao.com/video/death-speaks/",
-      },
-      {
-        title: "Live it. Give it.",
-        thumbnail: "https://shobarao.com/wp-content/uploads/2024/06/Live-it.-Give-it-Shoba-Rao.jpg",
-        url: "https://shobarao.com/video/live-it-give-it/",
-      },
-    ],
+    videos: videoTalks,
     posts: blogPosts,
     podcasts: podcastEpisodes,
     events: [] as {
