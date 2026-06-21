@@ -33,7 +33,13 @@ The real shobarao.com Events page lists **no upcoming events**. The site therefo
 ## No user-clickable links back to the original site
 Migrated content must never link users back to shobarao.com. Only two external destinations are allowed: the Vani app link and the Amazon book-selling links.
 **How to apply:** In the auto-generated data files (`postsData.ts`/`podcastsData.ts`/`videosData.ts`), the generator must unwrap any `<a href="...shobarao.com...">` anchor to plain text (or convert media anchors like a `.mp4` into an inline `<video controls>` embed). The "originally published on shobarao.com" credit blocks were removed from post/podcast/video detail pages.
-**Exception:** inline image/media `src="...shobarao.com/wp-content/..."` URLs are kept — they render media, they are not navigation. Re-add the unwrap step whenever content is regenerated.
+**Exception:** inline image/media `src` URLs are media, not navigation. Re-add the unwrap step whenever content is regenerated.
+
+## Images are localized (self-contained, not hotlinked)
+All images referenced by `postsData.ts`/`videosData.ts`/`podcastsData.ts` (featured images, thumbnails, and embedded `<img>` in post HTML) are downloaded into `public/assets/migrated/<original-uploads-subpath>` and referenced by the root-relative path `/assets/migrated/...` (the `https://shobarao.com/wp-content/uploads/` prefix is rewritten to `/assets/migrated/`). ~45 images, ~8MB. Works because the artifact base path is `/`.
+**Why:** site must not depend on the live shobarao.com for images (it could go down/change). User explicitly wanted independence from the main site.
+**Exception — the 2 large `.mp4` videos stay hotlinked** (`HCPpanel-Stanford.mp4` ~34MB in a post; `New-Normal-D101.mp4` ~281MB as `videosData` `mp4Url`) — too large to commit. If full independence is needed, move these to object storage, not the repo.
+**How to apply when regenerating data:** after generating, download every `shobarao.com/wp-content/uploads/...` image into `public/assets/migrated/` preserving subpath, rewrite the prefix to `/assets/migrated/`, then revert the 2 mp4 URLs back to absolute. `sourceUrl` fields keep their shobarao.com value (metadata only, never rendered as links).
 
 ## Keynotes are migrated in-app (detail pages, no modal)
 Keynote detail lives in `content.ts` (`slug`, `benefitsHeading`, `benefits[]`, `video.slug`) and renders at `/keynotes/:slug` via `src/pages/keynote.tsx` (hero, sample video resolved from `videosData` by slug, learning objectives, conditional benefit cards, prev/next, Calendly "Book Shoba" CTA). `Keynotes.tsx` has NO modal — cards link internally via wouter `<Link>`.
