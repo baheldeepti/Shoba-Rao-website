@@ -59,7 +59,7 @@ export function Contact() {
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Name"
                 aria-label="Name"
-                className="rounded-lg border-gray-200 focus-visible:ring-primary"
+                className="rounded-xl border-gray-200 focus-visible:ring-primary"
               />
               <Input
                 type="email"
@@ -68,7 +68,7 @@ export function Contact() {
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Email"
                 aria-label="Email"
-                className="rounded-lg border-gray-200 focus-visible:ring-primary"
+                className="rounded-xl border-gray-200 focus-visible:ring-primary"
               />
               <Button
                 type="submit"

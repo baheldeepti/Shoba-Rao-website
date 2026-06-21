@@ -48,7 +48,7 @@ export function Hero() {
           <div className="flex flex-wrap gap-4">
             <Button
               asChild
-              className="rounded-full px-7 text-sm font-semibold bg-white text-secondary hover:bg-white/90"
+              className="rounded-full px-7 text-sm font-semibold bg-[#F1F1F1] text-secondary hover:bg-[#e6e6e6]"
             >
               <a href={`${base}#about`}>Learn More</a>
             </Button>
