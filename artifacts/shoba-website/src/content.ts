@@ -2,6 +2,8 @@ import { blogPosts } from "./postsData";
 import { podcastEpisodes } from "./podcastsData";
 import { videoTalks } from "./videosData";
 import tedxImage from "@assets/shoba-tedx.jpg";
+import tedxStageBg from "@assets/shoba-tedx-stage-bg.png";
+import heroCutout from "@assets/shoba-hero-cutout.png";
 import speakUpImage from "@assets/shoba-speak-up.jpg";
 import interviewImage from "@assets/shoba-interview.jpg";
 import authorPortrait from "@assets/shoba-author-portrait.png";
@@ -25,7 +27,8 @@ export const content = {
   hero: {
     title: "TEDx Speaker \u00B7 Advocacy Mentor \u00B7 Keynote Speaker \u00B7 Author \u00B7 Cancer Survivor",
     tagline: "Empowering you to advocate for yourself in healthcare, at work, and in life.",
-    image: tedxImage,
+    image: tedxStageBg,
+    portrait: heroCutout,
     stats: [
       { value: "3x", label: "Cancer Survivor" },
       { value: "1", label: "Kidney Transplant" },

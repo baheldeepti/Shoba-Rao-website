@@ -56,3 +56,8 @@ Keynote detail lives in `content.ts` (`slug`, `benefitsHeading`, `benefits[]`, `
 - Hero: dark full-bleed TEDx photo (`content.hero.image`) with left-dark gradient; white heading; SINGLE fully-rounded white "Learn More" pill → `#about` (matches original — the second "Get the Book" CTA was removed).
 - Footer: black minimal replica — brand name + horizontal divider + social icons row (FB/Twitter/LinkedIn), then "Privacy Policy | Terms of Service" + copyright. Original's "Powered by ATOMWARE" vendor credit intentionally NOT copied.
 - About: roles list (Advocacy Mentor, Author, Speaker, Survivor, Thriver, Techie) — NOT a fabricated academic credential card (an invented Stanford/M.S. card was removed).
+
+## Hero is a two-layer composition (not a single photo)
+The homepage hero exactly mirrors shobarao.com: a blurred TEDx TaftAvenue stage as the background (`content.hero.image`) plus a transparent PNG cutout of Shoba (teal blazer, standing) composited bottom-right (`content.hero.portrait`), with heading/bio/Learn-More copy on the left over a left-to-right dark gradient.
+**Where the assets came from:** the original Elementor homepage CSS (`/wp-content/uploads/elementor/css/post-2.css`) references the blurred stage bg `2025/02/Shoba-2-Background-2.png`; the cutout is an `<img>` in the home HTML named `2024/06/Shoba-Rao-Author-My-Race-Against-Death<ZWSP>.png` (filename contains a U+200B zero-width char — must percent-encode to download). Saved locally as `attached_assets/shoba-tedx-stage-bg.png` and `attached_assets/shoba-hero-cutout.png`, imported via the `@assets` alias.
+**Responsive rule:** cutout is `hidden md:block` so it never overlaps the text on mobile; text column gets right padding at md to clear the figure.
