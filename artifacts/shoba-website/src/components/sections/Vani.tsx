@@ -36,12 +36,12 @@ export function Vani() {
             </div>
 
             <h2 className="text-5xl md:text-6xl font-serif font-bold text-white mb-4 leading-tight">
-              Vani
+              Vaani
             </h2>
             <p className="text-primary text-lg font-medium mb-6 tracking-wide">Find your voice at the doctor's office.</p>
 
             <p className="text-white/75 text-xl leading-relaxed mb-10">
-              Vani helps you prepare the right questions before every medical appointment — so you leave with answers, clarity, and confidence. No more walking out wishing you had asked.
+              Vaani helps you prepare the right questions before every medical appointment — so you leave with answers, clarity, and confidence. No more walking out wishing you had asked.
             </p>
 
             <ul className="space-y-4 mb-10">
@@ -61,7 +61,7 @@ export function Vani() {
               className="bg-primary text-secondary hover:bg-primary/90 rounded-full px-10 py-6 text-base font-semibold gap-2 shadow-lg shadow-primary/20"
             >
               <a href={vani.url} target="_blank" rel="noopener noreferrer">
-                Try Vani Free
+                Try Vaani Free
                 <ArrowRight className="w-5 h-5" />
               </a>
             </Button>
@@ -84,7 +84,7 @@ export function Vani() {
                     <div className="w-16 h-1.5 bg-white/20 rounded-full" />
                     <div className="w-2 h-2 bg-primary rounded-full" />
                   </div>
-                  <h3 className="text-white font-serif text-2xl font-bold">Vani</h3>
+                  <h3 className="text-white font-serif text-2xl font-bold">Vaani</h3>
                   <p className="text-white/60 text-xs mt-1">Your Self-Advocacy Companion</p>
                 </div>
 
