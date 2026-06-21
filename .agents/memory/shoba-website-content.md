@@ -38,11 +38,15 @@ Migrated content must never link users back to shobarao.com. Only two external d
 ## Keynotes are migrated in-app (detail pages, no modal)
 Keynote detail lives in `content.ts` (`slug`, `benefitsHeading`, `benefits[]`, `video.slug`) and renders at `/keynotes/:slug` via `src/pages/keynote.tsx` (hero, sample video resolved from `videosData` by slug, learning objectives, conditional benefit cards, prev/next, Calendly "Book Shoba" CTA). `Keynotes.tsx` has NO modal — cards link internally via wouter `<Link>`.
 
-## Contact = Calendly, not email
-Direct email display was removed everywhere; all "get in touch"/booking CTAs point to `content.global.calendlyUrl`. Do not reintroduce a mailto/email-copy contact method unless the user asks.
+## Contact = original's split-card email form (replica)
+`Contact.tsx` is a faithful replica of shobarao.com's contact card: left = vintage parrots/lilies illustration (`attached_assets/generated_images/contact-parrots.png`), right = "Contact Shoba" + italic subtitle "Contact Shoba for more information or inquiries" + `mailto:` link to `content.global.email` (shoba@shobarao.com) + Name + Email fields + teal "Send" pill.
+**Send is an honest `mailto:` compose** (opens the visitor's mail client prefilled) — NOT a fake/simulated success state. Do not reintroduce a fabricated "Message Sent!" confirmation; there is no backend submission.
+**Why:** User asked for a visual replica of the original (which uses an email form), superseding the earlier Calendly-only contact decision. Booking CTAs elsewhere (events empty state, "Book Shoba") still use Calendly.
 
 ## Visual identity (replicates shobarao.com)
 - Palette: navy `#234C74` (--secondary), teal `#74B8B9` (--primary AND --accent — kept equal), gray `#69727D`. NO gold. Section components hardcode these hexes inline; keep new work on the same three.
 - Type: Helvetica/Arial system sans only. Both `--app-font-sans` and `--app-font-serif` point at the same sans stack, so existing `font-serif` heading classes render sans — do not re-add Fraunces/serif.
 - Navbar: two tiers (black social bar + navy nav, ~116px tall). Transparent only over the dark homepage hero (`location === "/" && !scrolled`), solid navy on every other route/scroll state. `section[id] { scroll-margin-top: 116px }` keeps anchor jumps clear of the fixed header.
-- Hero: dark full-bleed TEDx photo (`content.hero.image`) with left-dark gradient; white heading; fully-rounded pill CTAs (light-gray "Learn More", teal "Get the Book").
+- Hero: dark full-bleed TEDx photo (`content.hero.image`) with left-dark gradient; white heading; SINGLE fully-rounded white "Learn More" pill → `#about` (matches original — the second "Get the Book" CTA was removed).
+- Footer: black minimal replica — brand name + horizontal divider + social icons row (FB/Twitter/LinkedIn), then "Privacy Policy | Terms of Service" + copyright. Original's "Powered by ATOMWARE" vendor credit intentionally NOT copied.
+- About: roles list (Advocacy Mentor, Author, Speaker, Survivor, Thriver, Techie) — NOT a fabricated academic credential card (an invented Stanford/M.S. card was removed).

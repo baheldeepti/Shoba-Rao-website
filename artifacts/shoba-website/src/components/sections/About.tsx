@@ -26,17 +26,23 @@ export function About() {
               />
               <div className="absolute inset-0 bg-secondary/5 mix-blend-multiply" />
             </div>
-            {/* Decorative teal blob */}
+            {/* Decorative teal blobs */}
             <div className="absolute -bottom-6 -right-6 w-40 h-40 rounded-full pointer-events-none"
-              style={{ background: "rgba(42,173,168,0.12)", filter: "blur(24px)" }} />
+              style={{ background: "rgba(116,184,185,0.18)", filter: "blur(24px)" }} />
             <div className="absolute -top-6 -left-6 w-32 h-32 rounded-full pointer-events-none"
-              style={{ background: "rgba(201,168,76,0.1)", filter: "blur(20px)" }} />
+              style={{ background: "rgba(35,76,116,0.12)", filter: "blur(20px)" }} />
 
-            {/* Floating credential card */}
-            <div className="absolute -right-6 bottom-16 bg-white rounded-2xl shadow-xl p-4 border border-gray-100 w-48">
-              <div className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1">Education</div>
-              <div className="text-sm font-serif font-bold text-secondary leading-tight">M.S. Electrical Engineering</div>
-              <div className="text-xs text-primary mt-1 font-medium">Stanford University</div>
+            {/* Floating roles card */}
+            <div className="absolute -right-6 bottom-16 bg-white rounded-2xl shadow-xl p-5 border border-gray-100 w-52">
+              <div className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Shoba Rao</div>
+              <ul className="text-sm font-semibold text-secondary leading-relaxed space-y-0.5">
+                <li>Advocacy Mentor</li>
+                <li>Author</li>
+                <li>Speaker</li>
+                <li>Survivor</li>
+                <li>Thriver</li>
+                <li>Techie</li>
+              </ul>
             </div>
           </motion.div>
 

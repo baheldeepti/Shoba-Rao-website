@@ -64,7 +64,7 @@ export function Keynotes() {
                       <span
                         key={audience}
                         className="text-xs font-medium px-3 py-1 rounded-full border text-primary"
-                        style={{ borderColor: "rgba(42,173,168,0.35)", background: "rgba(42,173,168,0.06)" }}
+                        style={{ borderColor: "rgba(116,184,185,0.45)", background: "rgba(116,184,185,0.08)" }}
                       >
                         {audience}
                       </span>

@@ -41,7 +41,7 @@ export function Resources() {
                 </div>
                 <div
                   className="inline-block text-xs font-semibold text-primary uppercase tracking-widest mb-2 px-3 py-1 rounded-full"
-                  style={{ background: "rgba(42,173,168,0.08)", border: "1px solid rgba(42,173,168,0.25)" }}
+                  style={{ background: "rgba(116,184,185,0.08)", border: "1px solid rgba(116,184,185,0.25)" }}
                 >
                   {item.subtitle}
                 </div>

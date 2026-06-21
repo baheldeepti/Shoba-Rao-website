@@ -53,15 +53,6 @@ export function Hero() {
             >
               <a href={`${base}#about`}>Learn More</a>
             </Button>
-            <Button
-              asChild
-              size="lg"
-              className="rounded-full px-8 py-6 text-base font-semibold bg-primary text-primary-foreground hover:bg-primary/90"
-            >
-              <a href={content.global.amazonComUrl} target="_blank" rel="noopener noreferrer">
-                Get the Book
-              </a>
-            </Button>
           </div>
         </motion.div>
       </div>
