@@ -30,5 +30,13 @@ The real shobarao.com Events page lists **no upcoming events**. The site therefo
 **Why:** This is a real person's professional site; earlier fabricated event dates/locations were rejected by the user.
 **How to apply:** Do not add placeholder/illustrative events (or any other fabricated factual data) unless the user supplies real, verifiable details.
 
+## No user-clickable links back to the original site
+Migrated content must never link users back to shobarao.com. Only two external destinations are allowed: the Vani app link and the Amazon book-selling links.
+**How to apply:** In the auto-generated data files (`postsData.ts`/`podcastsData.ts`/`videosData.ts`), the generator must unwrap any `<a href="...shobarao.com...">` anchor to plain text (or convert media anchors like a `.mp4` into an inline `<video controls>` embed). The "originally published on shobarao.com" credit blocks were removed from post/podcast/video detail pages.
+**Exception:** inline image/media `src="...shobarao.com/wp-content/..."` URLs are kept — they render media, they are not navigation. Re-add the unwrap step whenever content is regenerated.
+
+## Keynotes are migrated in-app (detail pages, no modal)
+Keynote detail lives in `content.ts` (`slug`, `benefitsHeading`, `benefits[]`, `video.slug`) and renders at `/keynotes/:slug` via `src/pages/keynote.tsx` (hero, sample video resolved from `videosData` by slug, learning objectives, conditional benefit cards, prev/next, Calendly "Book Shoba" CTA). `Keynotes.tsx` has NO modal — cards link internally via wouter `<Link>`.
+
 ## Contact = Calendly, not email
 Direct email display was removed everywhere; all "get in touch"/booking CTAs point to `content.global.calendlyUrl`. Do not reintroduce a mailto/email-copy contact method unless the user asks.

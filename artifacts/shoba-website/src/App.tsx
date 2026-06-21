@@ -8,6 +8,7 @@ import Home from "@/pages/home";
 import Post from "@/pages/post";
 import Podcast from "@/pages/podcast";
 import Video from "@/pages/video";
+import Keynote from "@/pages/keynote";
 
 const queryClient = new QueryClient();
 
@@ -18,6 +19,7 @@ function Router() {
       <Route path="/posts/:slug" component={Post} />
       <Route path="/podcasts/:slug" component={Podcast} />
       <Route path="/videos/:slug" component={Video} />
+      <Route path="/keynotes/:slug" component={Keynote} />
       <Route component={NotFound} />
     </Switch>
   );

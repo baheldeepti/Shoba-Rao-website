@@ -105,17 +105,6 @@ export default function Video() {
               />
             )}
 
-            <div className="mt-8 pt-6 border-t border-secondary/10 text-sm text-gray-400">
-              Originally published on{" "}
-              <a
-                href={video.sourceUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                shobarao.com
-              </a>
-            </div>
           </motion.div>
 
           {/* Prev / Next */}

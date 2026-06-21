@@ -57,9 +57,16 @@ export const content = {
         ],
         video: {
           title: "The importance of healthcare self advocacy | Shoba Rao | TEDxTaftAvenue",
-          url: "https://shobarao.com/video/the-importance-of-healthcare-self-advocacy-shoba-rao-tedxtaftavenue/",
+          slug: "the-importance-of-healthcare-self-advocacy-shoba-rao-tedxtaftavenue",
         },
-        url: "https://shobarao.com/advocating-for-your-health-and-wellness/",
+        slug: "advocating-for-your-health-and-wellness",
+        benefitsHeading: "Why Advocate for Your Health?",
+        benefits: [
+          { title: "Personalized Care", description: "Every individual is unique, and so are their health needs. By advocating for yourself, you ensure that your healthcare is tailored to your specific needs and preferences." },
+          { title: "Informed Decisions", description: "With the plethora of medical information available, it's essential to discern what's relevant to you. Being an active participant in your healthcare journey allows you to make decisions based on accurate and pertinent information." },
+          { title: "Empowerment", description: "Taking charge of your health boosts your confidence and empowers you to make choices that align with your values and beliefs." },
+          { title: "Improved Outcomes", description: "Studies have shown that patients who are engaged and proactive in their healthcare often have better outcomes and improved quality of life." },
+        ],
       },
       {
         id: "workplace",
@@ -77,9 +84,16 @@ export const content = {
         ],
         video: {
           title: "Shoba Rao | Speak Up: Moving Beyond Bias and Barriers | SPEAK: Resilience",
-          url: "https://shobarao.com/video/shoba-rao-speak-up-moving-beyond-bias-and-barriers-speak-resilience/",
+          slug: "shoba-rao-speak-up-moving-beyond-bias-and-barriers-speak-resilience",
         },
-        url: "https://shobarao.com/empowering-self-advocacy-in-the-workplace/",
+        slug: "empowering-self-advocacy-in-the-workplace",
+        benefitsHeading: "Why Self-Advocacy Matters at Work",
+        benefits: [
+          { title: "Personal Empowerment", description: "Self-advocacy empowers individuals to take control of their careers. By speaking up for oneself, individuals can ensure that their needs, desires, and aspirations are recognized and addressed." },
+          { title: "Career Advancement", description: "Often, promotions, raises, and opportunities don't just come to those who wait; they come to those who ask." },
+          { title: "Addressing Workplace Issues", description: "Not all workplace environments are perfect. Issues related to discrimination, harassment, or unfair treatment can arise. Self-advocacy is essential in these situations to ensure that concerns are addressed, and a safe, respectful workplace environment is maintained." },
+          { title: "Ensuring Fair Compensation", description: "Discussing salaries and benefits can be challenging, but it's essential to ensure that one is fairly compensated for their work and skills. Self-advocacy plays a crucial role in salary negotiations and discussions about benefits." },
+        ],
       },
       {
         id: "communication",
@@ -97,9 +111,11 @@ export const content = {
         ],
         video: {
           title: "Interview with Shoba Rao, author of \u201CMy Race Against Death\u201D",
-          url: "https://shobarao.com/video/interview-with-shoba-rao-author-of-my-race-against-death/",
+          slug: "interview-with-shoba-rao-author-of-my-race-against-death",
         },
-        url: "https://shobarao.com/harnessing-body-language-and-voice-for-impactful-communications/",
+        slug: "harnessing-body-language-and-voice-for-impactful-communications",
+        benefitsHeading: "",
+        benefits: [] as { title: string; description: string }[],
       },
     ],
   },

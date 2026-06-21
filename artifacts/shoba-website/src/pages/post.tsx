@@ -87,17 +87,6 @@ export default function Post() {
             data-testid="post-content"
           />
 
-          <div className="mt-10 pt-6 border-t border-secondary/10 text-sm text-gray-400">
-            Originally published on{" "}
-            <a
-              href={post.sourceUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-primary hover:underline"
-            >
-              shobarao.com
-            </a>
-          </div>
         </motion.article>
 
         {/* Prev / Next */}
