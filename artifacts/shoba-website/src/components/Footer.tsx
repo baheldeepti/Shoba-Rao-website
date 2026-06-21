@@ -14,10 +14,7 @@ export function Footer() {
           {/* Brand */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-9 h-9 bg-primary rounded-lg flex items-center justify-center">
-                <span className="text-white font-serif text-xl font-bold leading-none">S</span>
-              </div>
-              <span className="text-xl font-serif font-bold text-white">Shoba Rao</span>
+              <img src={content.global.logoWhite} alt="Shoba Rao" className="h-10 w-auto" />
             </div>
             <p className="text-secondary-foreground/70 max-w-sm mb-8 text-sm font-light leading-relaxed">
               {content.hero.tagline}

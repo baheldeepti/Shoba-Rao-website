@@ -40,3 +40,9 @@ Keynote detail lives in `content.ts` (`slug`, `benefitsHeading`, `benefits[]`, `
 
 ## Contact = Calendly, not email
 Direct email display was removed everywhere; all "get in touch"/booking CTAs point to `content.global.calendlyUrl`. Do not reintroduce a mailto/email-copy contact method unless the user asks.
+
+## Visual identity (replicates shobarao.com)
+- Palette: navy `#234C74` (--secondary), teal `#74B8B9` (--primary AND --accent — kept equal), gray `#69727D`. NO gold. Section components hardcode these hexes inline; keep new work on the same three.
+- Type: Helvetica/Arial system sans only. Both `--app-font-sans` and `--app-font-serif` point at the same sans stack, so existing `font-serif` heading classes render sans — do not re-add Fraunces/serif.
+- Navbar: two tiers (black social bar + navy nav, ~116px tall). Transparent only over the dark homepage hero (`location === "/" && !scrolled`), solid navy on every other route/scroll state. `section[id] { scroll-margin-top: 116px }` keeps anchor jumps clear of the fixed header.
+- Hero: dark full-bleed TEDx photo (`content.hero.image`) with left-dark gradient; white heading; fully-rounded pill CTAs (light-gray "Learn More", teal "Get the Book").

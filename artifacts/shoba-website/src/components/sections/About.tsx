@@ -53,7 +53,7 @@ export function About() {
             </h2>
 
             <div className="space-y-6 text-gray-500 leading-relaxed font-light">
-              <p className="text-lg text-secondary font-medium border-l-4 border-primary pl-6 py-1" style={{ borderColor: "#2AADA8" }}>
+              <p className="text-lg text-secondary font-medium border-l-4 border-primary pl-6 py-1" style={{ borderColor: "#74B8B9" }}>
                 Shoba Rao empowers people to advocate for themselves — in healthcare, at work, and in life.
               </p>
               <p className="text-base">{content.about.bio}</p>
