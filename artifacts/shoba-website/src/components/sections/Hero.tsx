@@ -30,26 +30,25 @@ export function Hero() {
 
       <div className="container relative z-10 mx-auto px-4 lg:px-8 pt-32 pb-20">
         <motion.div
-          className="max-w-2xl"
+          className="max-w-xl"
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 tracking-tight">
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-5 tracking-tight">
             {content.global.name}
           </h1>
 
-          <p className="text-base md:text-lg text-white/85 leading-relaxed mb-5">{intro}</p>
+          <p className="text-sm md:text-base text-white/85 leading-relaxed mb-4">{intro}</p>
 
           {second && (
-            <p className="text-base md:text-lg text-white/85 leading-relaxed mb-8">{second}</p>
+            <p className="text-sm md:text-base text-white/85 leading-relaxed mb-7">{second}</p>
           )}
 
           <div className="flex flex-wrap gap-4">
             <Button
               asChild
-              size="lg"
-              className="rounded-full px-8 py-6 text-base font-semibold bg-white text-secondary hover:bg-white/90"
+              className="rounded-full px-7 text-sm font-semibold bg-white text-secondary hover:bg-white/90"
             >
               <a href={`${base}#about`}>Learn More</a>
             </Button>
