@@ -1,6 +1,6 @@
 import React from "react";
 import { content } from "../content";
-import { Facebook, Twitter, Linkedin } from "lucide-react";
+import { Facebook, Twitter } from "lucide-react";
 
 export function Footer() {
   return (
@@ -14,7 +14,6 @@ export function Footer() {
             {[
               { href: content.global.socialLinks.facebook, Icon: Facebook, label: "Facebook" },
               { href: content.global.socialLinks.twitter, Icon: Twitter, label: "Twitter" },
-              { href: content.global.socialLinks.linkedin, Icon: Linkedin, label: "LinkedIn" },
             ].map(({ href, Icon, label }) => (
               <a
                 key={label}
