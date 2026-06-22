@@ -1,1 +1,2 @@
 - [Shoba website content](shoba-website-content.md) — content.ts is source of truth; no fabricated events (honest empty state), contact = Calendly not email
+- [Shoba website design](shoba-website-design.md) — match shobarao.com's restrained system: white/#F1F1F1/black bgs, navy Helvetica headings, teal buttons, solid navy navbar; no eyebrow pills/blobs/creative renames

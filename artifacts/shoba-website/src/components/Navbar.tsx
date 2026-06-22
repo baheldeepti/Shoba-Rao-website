@@ -1,5 +1,4 @@
-import React, { useState, useEffect } from "react";
-import { useLocation } from "wouter";
+import React, { useState } from "react";
 import { Menu, X, Facebook, Twitter } from "lucide-react";
 import { content } from "../content";
 import { Button } from "@/components/ui/button";
@@ -24,18 +23,6 @@ const socials = [
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
-  const [location] = useLocation();
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
-  // Transparent only over the dark homepage hero; solid navy elsewhere.
-  const transparent = location === "/" && !scrolled;
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
@@ -58,11 +45,7 @@ export function Navbar() {
       </div>
 
       {/* Main nav */}
-      <div
-        className={`transition-colors duration-300 ${
-          transparent ? "bg-secondary/25 backdrop-blur-sm" : "bg-secondary shadow-lg"
-        }`}
-      >
+      <div className="bg-secondary shadow-lg">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="flex items-center justify-between h-20">
             {/* Logo */}

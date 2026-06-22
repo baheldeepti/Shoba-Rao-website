@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { content } from "../../content";
 import { Button } from "@/components/ui/button";
-import { BookOpen, X, ShoppingBag, Check } from "lucide-react";
+import { X, ShoppingBag, Check } from "lucide-react";
 
 function BuyDirectModal({ onClose }: { onClose: () => void }) {
   const [form, setForm] = useState({ name: "", email: "", address: "", city: "", quantity: "1" });
@@ -32,10 +32,10 @@ function BuyDirectModal({ onClose }: { onClose: () => void }) {
         transition={{ duration: 0.25 }}
         className="bg-white rounded-2xl shadow-2xl w-full max-w-lg overflow-hidden"
       >
-        <div className="bg-[#234C74] text-white px-8 py-6 flex items-center justify-between">
+        <div className="bg-secondary text-white px-8 py-6 flex items-center justify-between">
           <div>
-            <h3 className="text-2xl font-serif font-bold">Buy Direct from Shoba</h3>
-            <p className="text-white/70 text-sm mt-1">Signed copies available · Ships worldwide</p>
+            <h3 className="text-2xl font-bold">Buy Direct from Shoba</h3>
+            <p className="text-white/70 text-sm mt-1">Signed copies available &middot; Ships worldwide</p>
           </div>
           <button
             onClick={onClose}
@@ -53,69 +53,69 @@ function BuyDirectModal({ onClose }: { onClose: () => void }) {
               <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Check className="w-8 h-8 text-green-600" />
               </div>
-              <h4 className="text-xl font-serif font-bold text-[#234C74] mb-2">Order Received!</h4>
-              <p className="text-[#69727D]">
-                Thank you, {form.name}. Shoba will be in touch at <strong>{form.email}</strong> with payment and shipping details within 1–2 business days.
+              <h4 className="text-xl font-bold text-secondary mb-2">Order Received!</h4>
+              <p className="text-gray-600">
+                Thank you, {form.name}. Shoba will be in touch at <strong>{form.email}</strong> with payment and shipping details within 1&ndash;2 business days.
               </p>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4" data-testid="form-buy-direct">
-              <div className="bg-[#74B8B9]/10 rounded-xl p-4 text-sm text-[#234C74]">
-                <strong>My Race Against Death</strong> — $18 USD / ₹399 INR per copy<br />
-                <span className="text-[#69727D]">Shoba will confirm payment method and shipping cost after receiving your order.</span>
+              <div className="bg-primary/10 rounded-xl p-4 text-sm text-secondary">
+                <strong>My Race Against Death</strong> &mdash; $18 USD / &#8377;399 INR per copy<br />
+                <span className="text-gray-600">Shoba will confirm payment method and shipping cost after receiving your order.</span>
               </div>
 
               <div className="grid grid-cols-2 gap-4">
                 <div className="col-span-2">
-                  <label className="block text-sm font-medium text-[#234C74] mb-1">Full Name *</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">Full Name *</label>
                   <input
                     type="text"
                     value={form.name}
                     onChange={e => setForm(f => ({ ...f, name: e.target.value }))}
-                    className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#74B8B9] transition"
+                    className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary transition"
                     placeholder="Your full name"
                     data-testid="input-name"
                   />
                 </div>
                 <div className="col-span-2">
-                  <label className="block text-sm font-medium text-[#234C74] mb-1">Email *</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">Email *</label>
                   <input
                     type="email"
                     value={form.email}
                     onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
-                    className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#74B8B9] transition"
+                    className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary transition"
                     placeholder="you@example.com"
                     data-testid="input-email"
                   />
                 </div>
                 <div className="col-span-2">
-                  <label className="block text-sm font-medium text-[#234C74] mb-1">Shipping Address *</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">Shipping Address *</label>
                   <input
                     type="text"
                     value={form.address}
                     onChange={e => setForm(f => ({ ...f, address: e.target.value }))}
-                    className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#74B8B9] transition"
+                    className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary transition"
                     placeholder="Street address"
                     data-testid="input-address"
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-[#234C74] mb-1">City / Country *</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">City / Country *</label>
                   <input
                     type="text"
                     value={form.city}
                     onChange={e => setForm(f => ({ ...f, city: e.target.value }))}
-                    className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#74B8B9] transition"
+                    className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary transition"
                     placeholder="City, Country"
                     data-testid="input-city"
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-[#234C74] mb-1">Quantity</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">Quantity</label>
                   <select
                     value={form.quantity}
                     onChange={e => setForm(f => ({ ...f, quantity: e.target.value }))}
-                    className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#74B8B9] transition bg-white"
+                    className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary transition bg-white"
                     data-testid="select-quantity"
                   >
                     {["1","2","3","4","5","10"].map(q => (
@@ -131,13 +131,13 @@ function BuyDirectModal({ onClose }: { onClose: () => void }) {
 
               <Button
                 type="submit"
-                className="w-full bg-[#234C74] hover:bg-[#234C74]/90 text-white py-6 rounded-xl text-base font-semibold"
+                className="w-full bg-secondary hover:bg-secondary/90 text-white py-6 rounded-full text-base font-semibold"
                 data-testid="button-submit-order"
               >
                 <ShoppingBag className="w-4 h-4 mr-2" />
                 Place Order Request
               </Button>
-              <p className="text-xs text-center text-[#69727D]">No payment taken here — Shoba will contact you to confirm.</p>
+              <p className="text-xs text-center text-gray-500">No payment taken here &mdash; Shoba will contact you to confirm.</p>
             </form>
           )}
         </div>
@@ -151,11 +151,8 @@ export function Book() {
 
   return (
     <>
-      <section id="book" className="py-24 bg-secondary text-secondary-foreground relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/5 -skew-x-12 translate-x-1/4" />
-        <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl" />
-
-        <div className="container mx-auto px-4 lg:px-8 relative z-10">
+      <section id="book" className="py-24 bg-white">
+        <div className="container mx-auto px-4 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
             <motion.div
@@ -165,18 +162,13 @@ export function Book() {
               transition={{ duration: 0.8 }}
               className="lg:col-span-5 order-2 lg:order-1"
             >
-              <div className="relative mx-auto max-w-md lg:max-w-full">
-                <div className="aspect-[2/3] rounded-sm shadow-2xl overflow-hidden border-4 border-white/10 relative group">
+              <div className="relative mx-auto max-w-xs lg:max-w-sm">
+                <div className="aspect-[2/3] rounded-sm shadow-xl overflow-hidden">
                   <img
                     src={content.book.image}
                     alt={content.book.heading}
                     className="w-full h-full object-cover"
                   />
-                  <div className="absolute left-0 top-0 bottom-0 w-4 bg-gradient-to-r from-black/40 to-transparent" />
-                  <div className="absolute inset-0 bg-gradient-to-tr from-secondary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                </div>
-                <div className="absolute -top-6 -right-6 bg-accent text-accent-foreground w-24 h-24 rounded-full flex items-center justify-center font-bold text-center p-2 shadow-lg transform rotate-12">
-                  Available Now
                 </div>
               </div>
             </motion.div>
@@ -186,29 +178,24 @@ export function Book() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="lg:col-span-7 order-1 lg:order-2 lg:pl-12"
+              className="lg:col-span-7 order-1 lg:order-2 lg:pl-8"
             >
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 text-primary-foreground mb-8 text-sm font-medium tracking-wide uppercase">
-                <BookOpen className="w-4 h-4 text-primary" />
-                Latest Book
-              </div>
-
-              <h2 className="text-4xl md:text-6xl font-serif font-bold text-white mb-6 leading-tight">
+              <h2 className="text-3xl md:text-4xl font-bold text-secondary mb-5 leading-tight">
                 {content.book.heading}
               </h2>
 
-              <p className="text-xl text-white/80 leading-relaxed mb-8">
+              <p className="text-lg text-gray-600 leading-relaxed mb-6">
                 {content.book.description}
               </p>
 
-              <blockquote className="border-l-4 border-accent pl-6 py-2 mb-10 text-white/90 italic text-lg font-serif">
+              <blockquote className="border-l-4 border-primary pl-6 py-1 mb-8 text-secondary italic">
                 {content.book.testimonial}
               </blockquote>
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-4">
                 <Button
                   size="lg"
-                  className="bg-accent text-accent-foreground hover:bg-accent/90 text-base px-8 py-6 rounded-full font-semibold"
+                  className="bg-primary text-primary-foreground hover:bg-primary/90 text-base px-8 rounded-full font-semibold"
                   asChild
                   data-testid="button-amazon-com"
                 >
@@ -220,7 +207,7 @@ export function Book() {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="border-white/30 text-white hover:bg-white/10 text-base px-8 py-6 rounded-full font-semibold"
+                  className="border-gray-300 text-secondary hover:border-primary hover:text-primary text-base px-8 rounded-full font-semibold"
                   asChild
                   data-testid="button-amazon-in"
                 >
@@ -231,7 +218,8 @@ export function Book() {
 
                 <Button
                   size="lg"
-                  className="bg-white text-[#234C74] hover:bg-white/90 text-base px-8 py-6 rounded-full font-semibold"
+                  variant="outline"
+                  className="border-gray-300 text-secondary hover:border-primary hover:text-primary text-base px-8 rounded-full font-semibold"
                   onClick={() => setShowModal(true)}
                   data-testid="button-buy-direct"
                 >
@@ -240,7 +228,7 @@ export function Book() {
                 </Button>
               </div>
 
-              <p className="text-white/50 text-sm mt-4">
+              <p className="text-gray-500 text-sm mt-4">
                 Signed copies available when ordering direct
               </p>
             </motion.div>

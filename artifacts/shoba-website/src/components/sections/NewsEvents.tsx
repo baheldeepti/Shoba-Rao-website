@@ -18,7 +18,7 @@ export function NewsEvents() {
   const [activeTab, setActiveTab] = useState<Tab>("videos");
 
   return (
-    <section id="news-events" className="py-24 bg-[#faf9f7]">
+    <section id="news-events" className="py-24 bg-[#F1F1F1]">
       <div className="container mx-auto px-4 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -27,38 +27,38 @@ export function NewsEvents() {
           transition={{ duration: 0.6 }}
           className="mb-14"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-secondary mb-6 text-sm font-medium tracking-wide uppercase">
-            <Play className="w-4 h-4 text-primary" />
+          <h2 className="text-3xl md:text-4xl font-bold text-secondary mb-4">
             News &amp; Events
-          </div>
-          <h2 className="text-4xl md:text-5xl font-serif font-bold text-secondary mb-4">
-            Stay in the Loop
           </h2>
-          <p className="text-lg text-gray-500 max-w-2xl font-light">
+          <p className="text-lg text-gray-600 max-w-2xl">
             {content.newsEvents.description}
           </p>
         </motion.div>
 
-        {/* Tabs */}
-        <div className="flex gap-2 mb-10 border-b border-secondary/10 overflow-x-auto pb-px">
-          {tabConfig.map((tab) => (
-            <button
-              key={tab.id}
-              onClick={() => setActiveTab(tab.id)}
-              data-testid={`tab-${tab.id}`}
-              className={`flex items-center gap-2 px-5 py-3 text-sm font-medium whitespace-nowrap border-b-2 transition-all duration-200 ${
-                activeTab === tab.id
-                  ? "border-primary text-secondary"
-                  : "border-transparent text-gray-500 hover:text-secondary"
-              }`}
-            >
-              {tab.icon}
-              {tab.label}
-            </button>
-          ))}
-        </div>
+        <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
+          {/* Tabs */}
+          <div className="lg:w-52 shrink-0">
+            <div className="flex lg:flex-col gap-1 overflow-x-auto">
+              {tabConfig.map((tab) => (
+                <button
+                  key={tab.id}
+                  onClick={() => setActiveTab(tab.id)}
+                  data-testid={`tab-${tab.id}`}
+                  className={`flex items-center gap-2 px-4 py-3 text-sm font-medium whitespace-nowrap text-left rounded-lg lg:rounded-none lg:border-l-2 transition-all duration-200 ${
+                    activeTab === tab.id
+                      ? "bg-white text-secondary shadow-sm lg:shadow-none lg:border-primary"
+                      : "text-gray-500 hover:text-secondary lg:border-transparent"
+                  }`}
+                >
+                  {tab.icon}
+                  {tab.label}
+                </button>
+              ))}
+            </div>
+          </div>
 
-        <AnimatePresence mode="wait">
+          <div className="flex-1 min-w-0">
+            <AnimatePresence mode="wait">
           {/* VIDEOS */}
           {activeTab === "videos" && (
             <motion.div
@@ -68,7 +68,7 @@ export function NewsEvents() {
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.3 }}
             >
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {content.newsEvents.videos.map((video, i) => (
                   <motion.div
                     key={video.slug}
@@ -148,7 +148,7 @@ export function NewsEvents() {
                         <h3 className="text-base font-semibold text-secondary leading-snug group-hover:text-primary transition-colors duration-200 mb-2">
                           {post.title}
                         </h3>
-                        <p className="text-sm text-gray-500 font-light leading-relaxed mb-4 flex-1">
+                        <p className="text-sm text-gray-600 leading-relaxed mb-4 flex-1">
                           {post.excerpt}
                         </p>
                         <span className="inline-flex items-center gap-1 text-xs font-medium text-primary">
@@ -250,10 +250,10 @@ export function NewsEvents() {
                   <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-6">
                     <Calendar className="w-7 h-7 text-primary" />
                   </div>
-                  <h3 className="text-2xl font-serif font-bold text-secondary mb-3">
+                  <h3 className="text-2xl font-bold text-secondary mb-3">
                     No upcoming events scheduled
                   </h3>
-                  <p className="text-gray-500 font-light mb-8 max-w-md mx-auto">
+                  <p className="text-gray-600 mb-8 max-w-md mx-auto">
                     Shoba speaks at healthcare conferences, corporate events, women's leadership summits,
                     and patient advocacy groups worldwide. Want her at yours?
                   </p>
@@ -270,7 +270,9 @@ export function NewsEvents() {
               )}
             </motion.div>
           )}
-        </AnimatePresence>
+            </AnimatePresence>
+          </div>
+        </div>
       </div>
     </section>
   );
