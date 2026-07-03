@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { content } from "../../content";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Mail } from "lucide-react";
+import { Mail, Calendar } from "lucide-react";
 import contactImage from "@assets/generated_images/contact-parrots.png";
 
 export function Contact() {
@@ -46,10 +46,19 @@ export function Contact() {
             </p>
             <a
               href={`mailto:${content.global.email}`}
-              className="inline-flex items-center justify-center gap-2 text-primary font-medium hover:underline mb-8"
+              className="inline-flex items-center justify-center gap-2 text-primary font-medium hover:underline mb-4"
             >
               <Mail className="w-4 h-4" />
               {content.global.email}
+            </a>
+            <a
+              href={content.global.calendlyUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 text-primary font-medium hover:underline mb-8"
+            >
+              <Calendar className="w-4 h-4" />
+              Schedule a call
             </a>
 
             <form onSubmit={handleSubmit} className="space-y-4">
