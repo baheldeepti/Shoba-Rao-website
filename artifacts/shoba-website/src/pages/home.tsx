@@ -15,7 +15,7 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col font-sans">
       <Navbar />
-      <main className="flex-1 pt-20">
+      <main className="flex-1">
         <Hero />
         <About />
         <Keynotes />

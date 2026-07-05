@@ -28,7 +28,7 @@ export default function Podcast() {
         <Navbar />
         <main className="flex-1 pt-20 flex items-center justify-center">
           <div className="text-center px-4 py-24">
-            <h1 className="text-3xl font-serif font-bold text-secondary mb-4">Episode not found</h1>
+            <h1 className="text-3xl font-bold text-secondary mb-4">Episode not found</h1>
             <p className="text-gray-500 mb-8">The podcast you're looking for doesn't exist.</p>
             <Button asChild className="rounded-full bg-accent text-accent-foreground hover:bg-accent/90 font-semibold">
               <a href={`${base}#news-events`}>Back to all podcasts</a>
@@ -45,7 +45,7 @@ export default function Podcast() {
       <Navbar />
       <main className="flex-1 pt-20">
         {/* Hero header */}
-        <div className="bg-[#faf9f7] border-b border-secondary/5">
+        <div className="bg-[#F1F1F1] border-b border-secondary/5">
           <div className="container mx-auto px-4 lg:px-8 py-12 max-w-3xl">
             <a
               href={`${base}#news-events`}
@@ -70,7 +70,7 @@ export default function Podcast() {
                   <Mic className="w-3.5 h-3.5" />
                   {episode.show}
                 </div>
-                <h1 className="text-2xl md:text-4xl font-serif font-bold text-secondary leading-tight mb-3">
+                <h1 className="text-2xl md:text-4xl font-bold text-secondary leading-tight mb-3">
                   {episode.title}
                 </h1>
                 <div className="flex items-center gap-2 text-sm text-gray-400">
@@ -91,7 +91,7 @@ export default function Podcast() {
         >
           <h2 className="text-sm font-semibold uppercase tracking-widest text-gray-400 mb-6">About this episode</h2>
           <div
-            className="prose prose-lg max-w-none prose-headings:font-serif prose-headings:text-secondary prose-p:text-gray-600 prose-p:font-light prose-a:text-primary prose-a:no-underline hover:prose-a:underline prose-strong:text-secondary prose-li:text-gray-600 prose-li:font-light prose-img:rounded-xl [&_img]:mx-auto"
+            className="prose prose-lg max-w-none prose-headings:text-secondary prose-p:text-gray-600 prose-p:font-light prose-a:text-primary prose-a:no-underline hover:prose-a:underline prose-strong:text-secondary prose-li:text-gray-600 prose-li:font-light prose-img:rounded-xl [&_img]:mx-auto"
             dangerouslySetInnerHTML={{ __html: episode.html }}
             data-testid="podcast-content"
           />
@@ -134,7 +134,7 @@ export default function Podcast() {
           </div>
 
           <div className="mt-12 text-center bg-secondary rounded-3xl px-8 py-12">
-            <h2 className="text-2xl md:text-3xl font-serif font-bold text-white mb-3">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
               Invite Shoba on your show
             </h2>
             <p className="text-white/70 font-light mb-8 max-w-md mx-auto">

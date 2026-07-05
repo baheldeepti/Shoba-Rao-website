@@ -28,7 +28,7 @@ export default function Video() {
         <Navbar />
         <main className="flex-1 pt-20 flex items-center justify-center">
           <div className="text-center px-4 py-24">
-            <h1 className="text-3xl font-serif font-bold text-secondary mb-4">Video not found</h1>
+            <h1 className="text-3xl font-bold text-secondary mb-4">Video not found</h1>
             <p className="text-gray-500 mb-8">The video you're looking for doesn't exist.</p>
             <Button asChild className="rounded-full bg-accent text-accent-foreground hover:bg-accent/90 font-semibold">
               <a href={`${base}#news-events`}>Back to all videos</a>
@@ -91,7 +91,7 @@ export default function Video() {
                 <Calendar className="w-3.5 h-3.5" />
                 {video.date}
               </div>
-              <h1 className="text-2xl md:text-4xl font-serif font-bold text-secondary leading-tight">
+              <h1 className="text-2xl md:text-4xl font-bold text-secondary leading-tight">
                 {video.title}
               </h1>
             </div>
@@ -99,7 +99,7 @@ export default function Video() {
             {/* Description */}
             {video.html && video.html.replace(/<[^>]+>/g, "").trim() && (
               <div
-                className="prose prose-lg max-w-none mt-6 prose-headings:font-serif prose-headings:text-secondary prose-p:text-gray-600 prose-p:font-light prose-a:text-primary prose-a:no-underline hover:prose-a:underline prose-strong:text-secondary prose-li:text-gray-600 prose-li:font-light"
+                className="prose prose-lg max-w-none mt-6 prose-headings:text-secondary prose-p:text-gray-600 prose-p:font-light prose-a:text-primary prose-a:no-underline hover:prose-a:underline prose-strong:text-secondary prose-li:text-gray-600 prose-li:font-light"
                 dangerouslySetInnerHTML={{ __html: video.html }}
                 data-testid="video-content"
               />
@@ -142,7 +142,7 @@ export default function Video() {
           </div>
 
           <div className="mt-12 text-center bg-secondary rounded-3xl px-8 py-12">
-            <h2 className="text-2xl md:text-3xl font-serif font-bold text-white mb-3">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
               Bring Shoba to your stage
             </h2>
             <p className="text-white/70 font-light mb-8 max-w-md mx-auto">

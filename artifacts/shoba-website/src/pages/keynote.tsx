@@ -29,7 +29,7 @@ export default function Keynote() {
         <Navbar />
         <main className="flex-1 pt-20 flex items-center justify-center">
           <div className="text-center px-4 py-24">
-            <h1 className="text-3xl font-serif font-bold text-secondary mb-4">Keynote not found</h1>
+            <h1 className="text-3xl font-bold text-secondary mb-4">Keynote not found</h1>
             <p className="text-gray-500 mb-8">The keynote you're looking for doesn't exist.</p>
             <Button asChild className="rounded-full bg-accent text-accent-foreground hover:bg-accent/90 font-semibold">
               <a href={`${base}#keynotes`}>Back to all keynotes</a>
@@ -48,7 +48,7 @@ export default function Keynote() {
       <Navbar />
       <main className="flex-1 pt-20">
         {/* Hero */}
-        <div className="relative overflow-hidden" style={{ background: "#F4F8FF" }}>
+        <div className="relative overflow-hidden bg-[#F1F1F1]">
           <div className="container mx-auto px-4 lg:px-8 max-w-4xl py-12">
             <a
               href={`${base}#keynotes`}
@@ -61,7 +61,7 @@ export default function Keynote() {
             <span className="text-xs font-semibold text-primary uppercase tracking-widest mb-4 block">
               {keynote.category}
             </span>
-            <h1 className="text-3xl md:text-5xl font-serif font-bold text-secondary leading-tight mb-6">
+            <h1 className="text-3xl md:text-5xl font-bold text-secondary leading-tight mb-6">
               {keynote.title}
             </h1>
             <p className="text-lg md:text-xl text-gray-600 font-light leading-relaxed max-w-3xl">
@@ -128,7 +128,7 @@ export default function Keynote() {
 
             {/* Learning objectives */}
             <div className="mb-14">
-              <h2 className="text-2xl md:text-3xl font-serif font-bold text-secondary mb-8">Learning Objectives</h2>
+              <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-8">Learning Objectives</h2>
               <ul className="space-y-5">
                 {keynote.objectives.map((obj) => (
                   <li key={obj.title} className="flex gap-4">
@@ -147,7 +147,7 @@ export default function Keynote() {
             {/* Why it matters */}
             {keynote.benefits.length > 0 && (
               <div className="mb-4">
-                <h2 className="text-2xl md:text-3xl font-serif font-bold text-secondary mb-8">
+                <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-8">
                   {keynote.benefitsHeading}
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -156,7 +156,7 @@ export default function Keynote() {
                       key={benefit.title}
                       className="rounded-2xl border border-secondary/10 bg-white p-6 shadow-sm"
                     >
-                      <h3 className="text-lg font-serif font-bold text-secondary mb-2">{benefit.title}</h3>
+                      <h3 className="text-lg font-bold text-secondary mb-2">{benefit.title}</h3>
                       <p className="text-sm text-gray-500 leading-relaxed font-light">{benefit.description}</p>
                     </div>
                   ))}
@@ -201,7 +201,7 @@ export default function Keynote() {
 
           {/* CTA */}
           <div className="mt-12 text-center bg-secondary rounded-3xl px-8 py-12">
-            <h2 className="text-2xl md:text-3xl font-serif font-bold text-white mb-3">Book Shoba</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">Book Shoba</h2>
             <p className="text-white/70 font-light mb-8 max-w-md mx-auto">
               Book Shoba for an inspiring and empowering speaking engagement today!
             </p>

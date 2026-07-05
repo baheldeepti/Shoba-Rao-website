@@ -1,4 +1,5 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
+import { useLocation } from "wouter";
 import { Menu, X, Facebook, Twitter } from "lucide-react";
 import { content } from "../content";
 import { Button } from "@/components/ui/button";
@@ -23,6 +24,18 @@ const socials = [
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const [location] = useLocation();
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const isHome = location === "/" || location === "";
+  const solid = scrolled || isOpen || !isHome;
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
@@ -45,7 +58,7 @@ export function Navbar() {
       </div>
 
       {/* Main nav */}
-      <div className="bg-secondary shadow-lg">
+      <div className={`transition-colors duration-300 ${solid ? "bg-secondary shadow-lg" : "bg-transparent"}`}>
         <div className="container mx-auto px-4 lg:px-8">
           <div className="flex items-center justify-between h-20">
             {/* Logo */}
