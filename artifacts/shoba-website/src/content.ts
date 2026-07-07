@@ -136,7 +136,7 @@ export const content = {
         title: "Vaani",
         subtitle: "Self-Advocacy App",
         description: "Find your voice at the doctor's office. Vaani helps you prepare the questions to ask — so you leave your appointment with answers, not regrets.",
-        url: "https://doctor-visit-prep--deepti-medimate.replit.app/",
+        url: "https://askvaani.org/",
         cta: "Try Vaani",
       },
       {
