@@ -6,8 +6,8 @@ import tedxStageBg from "@assets/shoba-tedx-stage-bg.png";
 import heroCutout from "@assets/shoba-hero-cutout.png";
 import speakUpImage from "@assets/shoba-speak-up.jpg";
 import interviewImage from "@assets/shoba-interview.jpg";
-import authorPortrait from "@assets/shoba-author-portrait.png";
-import bluePortrait from "@assets/shoba-blue-portrait.png";
+import speakerSheetImage from "@assets/shoba-speaker-sheet.png";
+import booksImage from "@assets/shoba-books.png";
 import logoWhite from "@assets/shoba-logo-white.png";
 
 export const content = {
@@ -27,6 +27,10 @@ export const content = {
   hero: {
     title: "TEDx Speaker \u00B7 Advocacy Mentor \u00B7 Keynote Speaker \u00B7 Author \u00B7 Cancer Survivor",
     tagline: "Empowering you to advocate for yourself in healthcare, at work, and in life.",
+    intro: [
+      "Shoba Rao is an Advocacy Mentor, enabling people to advocate for themselves. She passionately empowers self-advocacy, be it health, at work or elsewhere. She is a cancer survivor who inspires audiences with her powerful speeches about overcoming life's toughest challenges. As a strong advocate for self-advocacy in health, she shares her journey through three cancers and a kidney transplant to empower others.",
+      "She fervently believes in empowering women to advocate against bias, barriers and discrimination and aids by conducting workshops on better communication.",
+    ],
     image: tedxStageBg,
     portrait: heroCutout,
     stats: [
@@ -37,8 +41,16 @@ export const content = {
   },
   about: {
     heading: "Meet Shoba",
-    bio: "Shoba Rao is an Advocacy Mentor, enabling people to advocate for themselves. She passionately empowers self-advocacy, be it health, at work or elsewhere. She is a cancer survivor who inspires audiences with her powerful speeches about overcoming life's toughest challenges. As a strong advocate for self-advocacy in health, she shares her journey through three cancers and a kidney transplant to empower others. She fervently believes in empowering women to advocate against bias, barriers and discrimination and aids by conducting workshops on better communication.",
-    image: bluePortrait,
+    title: "Inspiring People to Take Control of Their Health, Career, and Future",
+    hook: "What happens when life demands that you become your own strongest advocate?",
+    paragraphs: [
+      "For Shoba Rao, that question became deeply personal. At the age of 22, she faced kidney failure. A year later, she received the gift of life through a kidney transplant donated by her mother. Over the years that followed, she confronted three separate cancer diagnoses, navigated countless medical decisions and surgeries, and learned firsthand that one of the most powerful tools we possess is our own voice.",
+      "Rather than allowing adversity to define her, Shoba transformed those experiences into a lifelong mission: empowering others to advocate for themselves\u2014with confidence, clarity, and purpose.",
+      "Professionally, Shoba brings over 30 years of technology leadership, leading global engineering teams, driving innovation, and mentoring professionals across the semiconductor and advanced battery industries. She combines analytical thinking with authentic leadership, offering audiences practical strategies they can apply immediately, be it speaking with a physician, leading a team, or navigating a difficult conversation at work.",
+      "As the author of My Race Against Death, Shoba shares the lessons she learned through resilience, self-advocacy, and perseverance. Her story resonates because it is not simply about surviving extraordinary challenges; it is about discovering the confidence to ask questions, make informed decisions, and take ownership of your future.",
+      "Shoba's keynote presentations inspire audiences to move from hesitation to action. Whether speaking to healthcare organizations, corporations, women's leadership conferences, employee resource groups, or professional associations, she equips participants with practical tools to communicate effectively, advocate for themselves, and create meaningful change.",
+    ],
+    image: speakerSheetImage,
   },
   keynotes: {
     heading: "Keynotes & Speaking",
@@ -126,7 +138,7 @@ export const content = {
     heading: "My Race Against Death",
     description: "A memoir of survival, self-advocacy, and finding purpose through three cancer diagnoses and a kidney transplant. Shoba's raw, honest account of fighting for her life — and what she learned about advocating for yourself when the stakes are highest.",
     testimonial: '"A profoundly moving and necessary guide for anyone facing a medical crisis. Shoba\'s story is a masterclass in resilience and the sheer will to survive."',
-    image: authorPortrait,
+    image: booksImage,
   },
   resources: {
     heading: "Tools & Resources",

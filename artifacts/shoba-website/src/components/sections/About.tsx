@@ -15,11 +15,11 @@ export function About() {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8 }}
           >
-            <div className="aspect-[4/5] relative rounded-2xl overflow-hidden shadow-lg max-w-md mx-auto lg:mx-0">
+            <div className="rounded-2xl overflow-hidden shadow-lg max-w-md mx-auto lg:mx-0">
               <img
                 src={content.about.image}
-                alt="Shoba Rao portrait"
-                className="w-full h-full object-cover"
+                alt="Shoba Rao speaker sheet"
+                className="w-full h-auto"
               />
             </div>
           </motion.div>
@@ -37,9 +37,14 @@ export function About() {
 
             <div className="space-y-5 text-gray-600 leading-relaxed">
               <p className="text-lg text-secondary font-medium">
-                Shoba Rao empowers people to advocate for themselves &mdash; in healthcare, at work, and in life.
+                {content.about.title}
               </p>
-              <p className="text-base">{content.about.bio}</p>
+              <p className="text-base italic text-secondary">{content.about.hook}</p>
+              {content.about.paragraphs.map((paragraph) => (
+                <p key={paragraph.slice(0, 40)} className="text-base">
+                  {paragraph}
+                </p>
+              ))}
             </div>
 
             <div className="mt-8 flex flex-wrap gap-4">

@@ -4,7 +4,7 @@ import { content } from "../../content";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Mail, Calendar } from "lucide-react";
-import contactImage from "@assets/generated_images/contact-parrots.png";
+import contactImage from "@assets/ContactShobaphoto_1783830658144.png";
 
 export function Contact() {
   const [name, setName] = useState("");
@@ -33,16 +33,19 @@ export function Contact() {
           <div className="relative min-h-[260px] md:min-h-full">
             <img
               src={contactImage}
-              alt="Vintage botanical illustration of parrots and lilies"
-              className="absolute inset-0 w-full h-full object-cover"
+              alt="Shoba Rao speaking on stage"
+              className="absolute inset-0 w-full h-full object-cover object-top"
             />
           </div>
 
           {/* Form panel */}
           <div className="bg-white p-8 md:p-12 flex flex-col justify-center">
             <h2 className="text-3xl md:text-4xl font-bold text-secondary mb-3 text-center">Contact Shoba</h2>
+            <p className="text-secondary font-medium text-center mb-2">
+              Ready to inspire your audience to take control of their health, career, and future?
+            </p>
             <p className="text-gray-500 italic text-center mb-4">
-              Contact Shoba for more information or inquiries
+              Let's discuss your event.
             </p>
             <a
               href={`mailto:${content.global.email}`}

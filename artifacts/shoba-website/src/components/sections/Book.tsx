@@ -163,13 +163,11 @@ export function Book() {
               className="lg:col-span-5 order-2 lg:order-1"
             >
               <div className="relative mx-auto max-w-xs lg:max-w-sm">
-                <div className="aspect-[2/3] rounded-sm shadow-xl overflow-hidden">
-                  <img
-                    src={content.book.image}
-                    alt={content.book.heading}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
+                <img
+                  src={content.book.image}
+                  alt={`${content.book.heading} book`}
+                  className="w-full h-auto"
+                />
               </div>
             </motion.div>
 

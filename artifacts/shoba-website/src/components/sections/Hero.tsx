@@ -6,9 +6,7 @@ import { Button } from "@/components/ui/button";
 const base = import.meta.env.BASE_URL;
 
 export function Hero() {
-  const splitToken = " She fervently believes";
-  const [intro, after] = content.about.bio.split(splitToken);
-  const second = after ? splitToken.trim() + after : "";
+  const [intro, second] = content.hero.intro;
 
   return (
     <section id="home" className="relative min-h-screen flex items-center bg-black overflow-hidden">
