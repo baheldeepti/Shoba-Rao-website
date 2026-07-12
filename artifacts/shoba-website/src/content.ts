@@ -6,7 +6,7 @@ import tedxStageBg from "@assets/shoba-tedx-stage-bg.png";
 import heroCutout from "@assets/shoba-hero-cutout.png";
 import speakUpImage from "@assets/shoba-speak-up.jpg";
 import interviewImage from "@assets/shoba-interview.jpg";
-import speakerSheetImage from "@assets/shoba-speaker-sheet.png";
+import headshotImage from "@assets/headshot4_1783830658145.png";
 import booksImage from "@assets/shoba-books.png";
 import logoWhite from "@assets/shoba-logo-white.png";
 
@@ -50,7 +50,7 @@ export const content = {
       "As the author of My Race Against Death, Shoba shares the lessons she learned through resilience, self-advocacy, and perseverance. Her story resonates because it is not simply about surviving extraordinary challenges; it is about discovering the confidence to ask questions, make informed decisions, and take ownership of your future.",
       "Shoba's keynote presentations inspire audiences to move from hesitation to action. Whether speaking to healthcare organizations, corporations, women's leadership conferences, employee resource groups, or professional associations, she equips participants with practical tools to communicate effectively, advocate for themselves, and create meaningful change.",
     ],
-    image: speakerSheetImage,
+    image: headshotImage,
   },
   keynotes: {
     heading: "Keynotes & Speaking",

@@ -18,7 +18,7 @@ export function About() {
             <div className="rounded-2xl overflow-hidden shadow-lg max-w-md mx-auto lg:mx-0">
               <img
                 src={content.about.image}
-                alt="Shoba Rao speaker sheet"
+                alt="Shoba Rao headshot"
                 className="w-full h-auto"
               />
             </div>
