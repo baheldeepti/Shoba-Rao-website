@@ -20,7 +20,7 @@ export const content = {
     socialLinks: {
       facebook: "https://facebook.com",
       twitter: "https://twitter.com",
-      linkedin: "https://linkedin.com",
+      linkedin: "https://www.linkedin.com/in/shoba-rao-6300282",
     },
     logoWhite,
   },

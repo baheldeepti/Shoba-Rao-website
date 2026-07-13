@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useLocation } from "wouter";
-import { Menu, X, Facebook, Twitter } from "lucide-react";
+import { Menu, X, Facebook, Twitter, Linkedin } from "lucide-react";
 import { content } from "../content";
 import { Button } from "@/components/ui/button";
 
@@ -20,6 +20,7 @@ const navLinks = [
 const socials = [
   { href: content.global.socialLinks.facebook, Icon: Facebook, label: "Facebook" },
   { href: content.global.socialLinks.twitter, Icon: Twitter, label: "Twitter" },
+  { href: content.global.socialLinks.linkedin, Icon: Linkedin, label: "LinkedIn" },
 ];
 
 export function Navbar() {
