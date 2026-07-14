@@ -1,7 +1,8 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Download, FileText } from "lucide-react";
+import { Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import speakerSheetImage from "@assets/Shoba_Rao_-_Speaker_Sheet_1784072496428.png";
 
 export function SpeakerSheet() {
   return (
@@ -42,27 +43,14 @@ export function SpeakerSheet() {
             <a
               href="/shoba-rao-speaker-profile.pdf"
               download="Shoba-Rao-Speaker-Profile.pdf"
-              className="group relative block w-56 cursor-pointer"
+              className="group relative block w-full max-w-sm cursor-pointer"
             >
-              <div className="bg-white rounded-xl shadow-lg border border-gray-100 p-4 group-hover:shadow-xl transition-shadow duration-300">
-                <div className="bg-[#F1F1F1] rounded-lg p-3 mb-3 flex items-center gap-3">
-                  <FileText className="w-8 h-8 text-primary shrink-0" />
-                  <div>
-                    <p className="text-xs font-bold text-secondary leading-tight">Shoba Rao</p>
-                    <p className="text-xs text-gray-500 leading-tight">Speaker Profile</p>
-                  </div>
-                </div>
-                <div className="space-y-1.5">
-                  {["Self-Advocacy for Health", "Self-Advocacy at Work", "Women Empowerment & Advocacy"].map((topic) => (
-                    <div key={topic} className="flex items-center gap-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
-                      <p className="text-xs text-gray-500">{topic}</p>
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-3 pt-3 border-t border-gray-100">
-                  <p className="text-xs text-gray-500 italic line-clamp-2">"Awfully inspiring is an understatement!"</p>
-                </div>
+              <div className="rounded-xl shadow-lg border border-gray-100 overflow-hidden group-hover:shadow-xl transition-shadow duration-300">
+                <img
+                  src={speakerSheetImage}
+                  alt="Shoba Rao speaker sheet"
+                  className="w-full h-auto"
+                />
               </div>
               <div className="mt-3 flex justify-center">
                 <span className="text-xs text-gray-500 group-hover:text-primary transition-colors flex items-center gap-1">
