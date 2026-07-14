@@ -40,7 +40,7 @@ export const content = {
     ],
   },
   about: {
-    heading: "Meet Shoba",
+    heading: "Meet Shoba Rao",
     title: "Inspiring People to Take Control of Their Health, Career, and Future",
     hook: "What happens when life demands that you become your own strongest advocate?",
     paragraphs: [
@@ -159,6 +159,34 @@ export const content = {
         cta: "Explore Resources",
       },
     ],
+  },
+  shobasPodcast: {
+    heading: "The Wellness Circuit",
+    tagline: "Real People. Real Lives. Better Health Together.",
+    hook: "Every health journey has a story. Every story has the power to inspire.",
+    paragraphs: [
+      "The Wellness Circuit is a podcast hosted by Shoba Rao and Sudha Rajagopalan, where meaningful conversations meet practical insights. Through honest discussions with patients, survivors, caregivers, healthcare professionals, researchers, and innovators, the podcast explores the human side of health and wellness.",
+      "From life-changing diagnoses and organ transplantation to cancer survivorship, mental well-being, AI in healthcare, and preventive care, each episode highlights the resilience of ordinary people facing extraordinary challenges.",
+      "As an engineer, Shoba sees wellness as a circuit\u2014where every connection matters. The podcast brings together experiences, knowledge, technology, and compassion to help listeners make informed decisions and become stronger advocates for their own health.",
+    ],
+    discoverHeading: "What You'll Discover",
+    discover: [
+      "Inspiring stories of resilience and hope",
+      "Practical health insights you can apply",
+      "Conversations with patients, caregivers, and medical experts",
+      "The growing role of AI and technology in healthcare",
+      "Tools to become your own best health advocate",
+    ],
+    guestsHeading: "Featured Guests Include",
+    guests: [
+      "Organ transplant recipients",
+      "Cancer survivors and advocates",
+      "Physicians and healthcare professionals",
+      "AI and healthcare innovators",
+      "Community leaders making a difference",
+    ],
+    closing: "Because better conversations lead to better health.",
+    youtubeUrl: "https://www.youtube.com/@TheWellnessCircuit-SS",
   },
   newsEvents: {
     description: "Stay up-to-date with the latest news and events featuring Shoba Rao, including upcoming speaking engagements, book signings, and inspiring stories of resilience and triumph.",

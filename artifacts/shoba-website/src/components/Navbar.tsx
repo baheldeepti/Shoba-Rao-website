@@ -13,6 +13,7 @@ const navLinks = [
   { name: "Keynotes", href: "#keynotes" },
   { name: "Resources", href: "#resources" },
   { name: "Vaani App", href: "#vani" },
+  { name: "Shoba's Podcast", href: "#shobas-podcast" },
   { name: "Posts & Events", href: "#news-events" },
   { name: "Contact", href: "#contact" },
 ];
