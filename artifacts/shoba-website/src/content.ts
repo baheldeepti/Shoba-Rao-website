@@ -6,7 +6,7 @@ import tedxStageBg from "@assets/shoba-tedx-stage-bg.png";
 import heroCutout from "@assets/shoba-hero-cutout.png";
 import speakUpImage from "@assets/shoba-speak-up.jpg";
 import interviewImage from "@assets/shoba-interview.jpg";
-import headshotImage from "@assets/headshot4_1783830658145.png";
+import speakerSheetImage from "@assets/Shoba_Rao_-_Speaker_Sheet_1784072496428.png";
 import booksImage from "@assets/shoba-books.png";
 import logoWhite from "@assets/shoba-logo-white.png";
 
@@ -52,7 +52,7 @@ export const content = {
       "Whether writing, speaking, or podcasting, Shoba is passionate about creating conversations that educate, inspire, and empower people to take control of their health, career, and future.",
       "Shoba's keynote presentations inspire audiences to move from hesitation to action. Whether speaking to healthcare organizations, corporations, women's leadership conferences, employee resource groups, or professional associations, she equips participants with practical tools to communicate effectively, advocate for themselves, and create meaningful change.",
     ],
-    image: headshotImage,
+    image: speakerSheetImage,
   },
   keynotes: {
     heading: "Keynotes & Speaking",

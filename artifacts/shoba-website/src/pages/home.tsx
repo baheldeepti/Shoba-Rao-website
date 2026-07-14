@@ -8,7 +8,6 @@ import { Book } from "@/components/sections/Book";
 import { Resources } from "@/components/sections/Resources";
 import { Vani } from "@/components/sections/Vani";
 import { ShobasPodcast } from "@/components/sections/ShobasPodcast";
-import { SpeakerSheet } from "@/components/sections/SpeakerSheet";
 import { NewsEvents } from "@/components/sections/NewsEvents";
 import { Contact } from "@/components/sections/Contact";
 
@@ -24,7 +23,6 @@ export default function Home() {
         <Resources />
         <Vani />
         <ShobasPodcast />
-        <SpeakerSheet />
         <NewsEvents />
         <Contact />
       </main>
