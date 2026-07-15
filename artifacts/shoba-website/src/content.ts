@@ -7,7 +7,7 @@ import heroCutout from "@assets/shoba-hero-cutout.png";
 import speakUpImage from "@assets/shoba-speak-up.jpg";
 import interviewImage from "@assets/shoba-interview.jpg";
 import speakerSheetImage from "@assets/Shoba_Rao_-_Speaker_Sheet_1784072496428.png";
-import booksImage from "@assets/shoba-books.png";
+import booksImage from "@assets/My-Race-Against-Death_photos_1784154562769.png";
 import logoWhite from "@assets/shoba-logo-white.png";
 
 export const content = {
