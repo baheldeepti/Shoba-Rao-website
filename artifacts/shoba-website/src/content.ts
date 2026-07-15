@@ -142,6 +142,29 @@ export const content = {
     testimonial: '"A profoundly moving and necessary guide for anyone facing a medical crisis. Shoba\'s story is a masterclass in resilience and the sheer will to survive."',
     image: booksImage,
   },
+  testimonials: {
+    heading: "What Readers & Audiences Say",
+    items: [
+      {
+        quote:
+          "Shoba Rao offers an honest appraisal of a lifetime's worth of experiences that enabled her to overcome several significant health crises with a sense of wisdom from which we can all benefit. Her courage and determination as she faced these struggles serve as a reference guide for the uncertainties that we will each face throughout our lives.",
+        name: "Corrie Painter",
+        role: "Cancer survivor, Scientist and Advocate for cancer research",
+      },
+      {
+        quote:
+          "Cancer and chronic disease memoirs abound but none I've read are from the perspective of a Hindu girl who grew up in India then moved to the US to become an engineer and forge a successful high-tech career in a male dominated world. An accomplished Toastmaster speaker, the speechwriting skills honed by the author shine throughout this captivating book.",
+        name: "Gloria Gene Moore",
+        role: "Survivor of Non-Hodgkins lymphomas, Breast cancer, and Angiosarcoma",
+      },
+      {
+        quote:
+          "In this inspiring book, author Shoba Rao brings us an insightful and a warm approach to a difficult subject. Her engineering mind and resolute spirit are beautifully portrayed as Shoba takes us on her complex journey into the world of cancer. She weaves her story of grit and determination in an easy-to-read format which makes the book very apt for all.",
+        name: "Lakshmi Mysore",
+        role: "Teacher",
+      },
+    ],
+  },
   resources: {
     heading: "Tools & Resources",
     description: "Digital tools designed to help you navigate your healthcare journey with confidence.",

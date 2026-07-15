@@ -5,6 +5,7 @@ import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
 import { Keynotes } from "@/components/sections/Keynotes";
 import { Book } from "@/components/sections/Book";
+import { Testimonials } from "@/components/sections/Testimonials";
 import { Resources } from "@/components/sections/Resources";
 import { Vani } from "@/components/sections/Vani";
 import { ShobasPodcast } from "@/components/sections/ShobasPodcast";
@@ -20,6 +21,7 @@ export default function Home() {
         <About />
         <Keynotes />
         <Book />
+        <Testimonials />
         <Resources />
         <Vani />
         <ShobasPodcast />
