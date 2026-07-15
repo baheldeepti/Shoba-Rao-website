@@ -7,13 +7,33 @@ import collageWide from "@assets/Logo_with_SS_1784088002885.png";
 import collageSudha from "@assets/Sudha_logo_1784087970502.png";
 import collageSneha from "@assets/sneha-logo_1784087986551.png";
 import collageGloria from "@assets/Glorialogo_1784088014716.png";
+import collageJamie from "@assets/Jamielogo_1784089967876.png";
 
 const podcast = content.shobasPodcast;
 
+const introUrl = "https://youtu.be/xa7joWPUSwQ?si=h00I4G49KSy96Pwx";
+
 const collage = [
-  { src: collageSudha, alt: "The Wellness Circuit episode with guest Sudha Rajagopalan" },
-  { src: collageSneha, alt: "The Wellness Circuit episode with guest Sneha Airani" },
-  { src: collageGloria, alt: "The Wellness Circuit episode with guest Gloria Gene Moore" },
+  {
+    src: collageSudha,
+    alt: "The Wellness Circuit episode with guest Sudha Rajagopalan",
+    url: "https://youtu.be/mn8AvsER2DI?si=SvIGj1n1Xd9b02SN",
+  },
+  {
+    src: collageSneha,
+    alt: "The Wellness Circuit episode with guest Sneha Airani",
+    url: "https://youtu.be/ZOSX8AAsT9E?si=ZoGmI5kMDgxQ-xqR",
+  },
+  {
+    src: collageJamie,
+    alt: "The Wellness Circuit episode with guest Jamie Imhof",
+    url: "https://youtu.be/iFi9mkTm1pQ?si=Dipsb3fu39H4jRrb",
+  },
+  {
+    src: collageGloria,
+    alt: "The Wellness Circuit episode with guest Gloria Gene Moore",
+    url: null,
+  },
 ];
 
 export function ShobasPodcast() {
@@ -29,19 +49,37 @@ export function ShobasPodcast() {
             transition={{ duration: 0.7 }}
             className="space-y-4"
           >
-            <div className="rounded-2xl overflow-hidden shadow-lg">
+            <a
+              href={introUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
+              data-testid="link-podcast-intro"
+            >
               <img
                 src={collageWide}
-                alt="The Wellness Circuit podcast hosted by Shoba and Sudha"
+                alt="The Wellness Circuit podcast hosted by Shoba and Sudha — watch the introduction"
                 className="w-full h-auto"
               />
-            </div>
-            <div className="grid grid-cols-3 gap-4">
-              {collage.map(({ src, alt }) => (
-                <div key={alt} className="rounded-xl overflow-hidden shadow-md">
-                  <img src={src} alt={alt} className="w-full h-full object-cover" />
-                </div>
-              ))}
+            </a>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+              {collage.map(({ src, alt, url }) =>
+                url ? (
+                  <a
+                    key={alt}
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300"
+                  >
+                    <img src={src} alt={alt} className="w-full h-full object-cover" />
+                  </a>
+                ) : (
+                  <div key={alt} className="rounded-xl overflow-hidden shadow-md">
+                    <img src={src} alt={alt} className="w-full h-full object-cover" />
+                  </div>
+                ),
+              )}
             </div>
           </motion.div>
 
