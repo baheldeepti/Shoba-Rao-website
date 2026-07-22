@@ -81,6 +81,26 @@ export default function Keynote() {
             </div>
           </div>
 
+          {/* Key takeaways / benefits */}
+          {keynote.benefits.length > 0 && (
+            <div className="max-w-4xl mx-auto pb-14">
+              <div className="h-px bg-secondary/20 mb-12" />
+              {keynote.benefitsHeading && (
+                <h2 className="text-3xl md:text-4xl font-bold text-secondary mb-12 text-center">
+                  {keynote.benefitsHeading}
+                </h2>
+              )}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                {keynote.benefits.map((benefit) => (
+                  <div key={benefit.title}>
+                    <h3 className="text-xl font-bold text-secondary mb-3">{benefit.title}</h3>
+                    <p className="text-sm text-gray-600 leading-relaxed">{benefit.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
           {/* Sample video */}
           {sampleVideo && (
             <div className="max-w-4xl mx-auto pb-20">
