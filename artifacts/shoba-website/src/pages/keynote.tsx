@@ -38,7 +38,11 @@ export default function Keynote() {
     );
   }
 
-  const sampleVideo = videoTalks.find((v) => v.slug === keynote.video.slug);
+  const directYoutubeId =
+    "youtubeId" in keynote.video ? keynote.video.youtubeId : undefined;
+  const sampleVideo = keynote.video.slug
+    ? videoTalks.find((v) => v.slug === keynote.video.slug)
+    : undefined;
 
   return (
     <div className="min-h-screen flex flex-col font-sans">
@@ -102,7 +106,22 @@ export default function Keynote() {
           )}
 
           {/* Sample video */}
-          {sampleVideo && (
+          {directYoutubeId ? (
+            <div className="max-w-4xl mx-auto pb-20">
+              <div className="h-px bg-secondary/20 mb-12" />
+              <div className="aspect-video w-full rounded-xl overflow-hidden bg-black shadow-lg">
+                <iframe
+                  className="w-full h-full"
+                  src={`https://www.youtube-nocookie.com/embed/${directYoutubeId}`}
+                  title={keynote.video.title}
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  data-testid="keynote-video-player"
+                />
+              </div>
+            </div>
+          ) : sampleVideo ? (
             <div className="max-w-4xl mx-auto pb-20">
               <div className="h-px bg-secondary/20 mb-12" />
               <div className="aspect-video w-full rounded-xl overflow-hidden bg-black shadow-lg">
@@ -130,7 +149,7 @@ export default function Keynote() {
                 )}
               </div>
             </div>
-          )}
+          ) : null}
         </motion.div>
       </main>
       <Footer />

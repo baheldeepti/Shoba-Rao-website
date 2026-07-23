@@ -127,8 +127,9 @@ export const content = {
           { title: "Engage in Interactive Exercises to Practice Self-Advocacy Skills", description: "Include interactive elements such as role-playing or group discussions, giving participants the chance to practice and receive feedback." },
         ],
         video: {
-          title: "Interview with Shoba Rao, author of \u201CMy Race Against Death\u201D",
-          slug: "interview-with-shoba-rao-author-of-my-race-against-death",
+          title: "Beyond Words — Harnessing Body Language and Voice for Impactful Communications",
+          slug: "",
+          youtubeId: "jpJBzZTdR6A",
         },
         slug: "harnessing-body-language-and-voice-for-impactful-communications",
         benefitsHeading: "",
