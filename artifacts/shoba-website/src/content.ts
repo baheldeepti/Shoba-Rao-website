@@ -6,7 +6,7 @@ import tedxStageBg from "@assets/shoba-tedx-stage-bg.png";
 import heroCutout from "@assets/shoba-hero-cutout.png";
 import speakUpImage from "@assets/shoba-speak-up.jpg";
 import interviewImage from "@assets/shoba-interview.jpg";
-import speakerSheetImage from "@assets/Speaker_Sheet_-Jul_17_1784348536493.png";
+import speakerSheetImage from "@assets/Shoba_Rao_Speaker_Sheet_Updated_1784870021534.png";
 import booksImage from "@assets/My-Race-Against-Death_photos_1784154562769.png";
 import logoWhite from "@assets/shoba-logo-white.png";
 
